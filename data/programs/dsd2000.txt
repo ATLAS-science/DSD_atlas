@@ -1,0 +1,66 @@
+# DSD 2000
+# source: https://dblp.org/db/conf/euromicro/euromicro2000.html (volume 1 of the EUROMICRO proceedings)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# DSD was then the Digital Systems Design part of the EUROMICRO Conference: these are the papers of volume 1 of its proceedings.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+@keynote How Internet and Intranets are Challenging All Educational System | Hermann A. Maurer {Hermann A. Maurer Dblpmxhermannamaurer}
+@keynote Higher and Higher Performance Microprocessors: Are The Problems Just Too Hard To Solve? | Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+@keynote Rethinking Engineering Research and Education for Post-PC Systems-on-a-Chip | Hugo De Man {Hugo De Man Dblpaexcdhh}
+On the Use of Reminder Systems in Healthcare | Arie Hasman {Arie Hasman Dblphjxgjjb}; Rianne Bindels {Rianne Bindels Dblphdxdeff}; Paul A. de Clercq {Paul A. de Clercq Dblpijxbchj}
+Towards Application-Specific Architecture Platforms: Embedded Systems Design Automation Technologies | Pierre G. Paulin {Pierre G. Paulin Dblpcfxgjdc}
+How to Implement the Future? | Chris Verhoef {Chris Verhoef Dblpvxchrisverhoef}
+A New State Assignment Method Targeting FPGA Implementations | Lech Józwiak {Lech Józwiak Dblpahxfada}; Aleksander Slusarczyk {Aleksander Slusarczyk Dblpcfxia}
+Performance Oriented Partitioning for Time-Multiplexed FPGA's | Per Andersson {Per Andersson Dblpgfxgede}; Krzysztof Kuchcinski {Krzysztof Kuchcinski Dblphixbcid}
+An Improved Column Compatibility Approach for Partition Based Functional Decomposition | Muthukumar Venkatesan {Muthukumar Venkatesan Dblpmxvenkatesanmuthukumar}; Robert J. Bignall {Robert J. Bignall Dblpejxcada}; Henry Selvaraj {Henry Selvaraj Dblpehxdcgd}
+A Simulink(c)-Based Approach to System Level Design and Architecture Selection | Luciano Lavagno {Luciano Lavagno Dblpdgxbbde}; Begoña Pino {Begoña Pino Dblpeexddgf}; Leonardo Maria Reyneri {Leonardo Maria Reyneri Dblpfgxgdie}; A. Serra {A. Serra Dblpcjxfbjd}
+Task Assignment and Scheduling under Memory Constraints | Radoslaw Szymanek {Radoslaw Szymanek Dblpdgxcdje}; Krzysztof Kuchcinski {Krzysztof Kuchcinski Dblphixbcid}
+Behavioral Specification of a Circuit Using SyncCharts: A Case Study | Charles André {Charles André Dblpeaxdhb}; Marie-Agnès Peraldi-Frati {Marie-Agnès Peraldi-Frati Dblpacxjda}
+Verification of Designs Containing Black Boxes | Wolfgang Günther {Wolfgang Günther Dblpgjxecebyb}; Nicole Drechsler {Nicole Drechsler Dblpdxnicoledrechsler}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Bernd Becker {Bernd Becker Dblpbxberndbecker}
+Formal Coverification of Embedded Systems Using Model Checking | Luis Alejandro Cortés {Luis Alejandro Cortés Dblpegxfaj}; Petru Eles {Petru Eles Dblpexpetrueles}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+Can Automatic Design Error Correction be Applied to Large Circuits? | Dirk W. Hoffmann {Dirk W. Hoffmann Dblphaxfhab}; Thomas Kropf {Thomas Kropf Dblpijxggde}
+IC Design Validation Using Message Sequence Charts | Harald P. E. Vranken {Harald P. E. Vranken Dblpbdxbfif}; Tomás Garciá Garciá {Tomás Garciá Garciá Dblpiaxcje}; Sjouke Mauw {Sjouke Mauw Dblpmxsjoukemauw}; Loe M. G. Feijs {Loe M. G. Feijs Dblpacxbccj}
+ACTion: Combining Logic Synthesis and Technology Mapping for MUX Based FPGAs | Wolfgang Günther {Wolfgang Günther Dblpgjxecebyb}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Decomposition-Based Synthesis and its Application in PAL-Oriented Technology Mapping | Dariusz Kania {Dariusz Kania Dblpfhxfbgh}
+A Technology Mapping Algorithm for PAL-Based Devices Using Multi-Output Function Graphs | Dariusz Kania {Dariusz Kania Dblpfhxfbgh}
+Application of Design Style in Evolutionary Multi-Level Networks Synthesis | Tadeusz Luba {Tadeusz Luba Dblpgjxegfa}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Svetlana N. Yanushkevich {Svetlana N. Yanushkevich Dblpjfxghf}; Vlad P. Shmerko {Vlad P. Shmerko Dblpbfxgfgb}; Joanna Kolodziejczyk {Joanna Kolodziejczyk Dblphcxdifi}
+A Novel Approach to Minimizing the Logic of Combinatorial Multiplexing Circuits in Product-Term-Based Hardware | Bernardo Kastrup {Bernardo Kastrup Dblphdxgggd}; Orlando Moreira {Orlando Moreira Dblpddxcafj}
+A New Method of Redundancy Addition for Circuit Optimization | Vitalij Ocheretnij {Vitalij Ocheretnij Dblpcixdihg}; Michael Gössel {Michael Gössel Dblphaxddah}; Vladimir V. Saposhnikov {Vladimir V. Saposhnikov Dblpgaxdiea}; Valerij V. Saposhnikov {Valerij V. Saposhnikov Dblpddcxcedj}
+Extensive Testing of Floating Point Unit | Janusz Sosnowski {Janusz Sosnowski Dblpaixccea}; Tomasz Bech {Tomasz Bech Dblpdexfgae}
+Testability of Circuits Derived from Lattice Diagrams | Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Wolfgang Günther {Wolfgang Günther Dblpgjxecebyb}; Bernd Becker {Bernd Becker Dblpbxberndbecker}
+Behavior-Preserving Transformations for Design-for-Test | Jeroen Voeten {Jeroen Voeten Dblphfxfijb}; Harald P. E. Vranken {Harald P. E. Vranken Dblpbdxbfif}
+Partitioning and Placement for Multi-FPGA Systems Using Genetic Algorithms | José Ignacio Hidalgo {José Ignacio Hidalgo Dblpjbxfeej}; Juan Lanchares {Juan Lanchares Dblpejxeebc}; Román Hermida {Román Hermida Dblpbhxddba}
+A Parameter to Measure the Efficiency of FPGA Based Logic Synthesis Tools | Henry Selvaraj {Henry Selvaraj Dblpehxdcgd}; B. Li {B. Li Dblpfixcifa}
+Efficient Scheduling of Conditional Behaviors Using Hierarchical Conditional Dependency Graphs in the CODESIS System | Apostolos A. Kountouris {Apostolos A. Kountouris Dblpdfxejhj}; Christophe Wolinski {Christophe Wolinski Dblpjfxbfje}
+Concurrent Control Systems: From Grafcet to VHDL | Frédéric Mallet {Frédéric Mallet Dblpjjxefhg}; Daniel Gaffé {Daniel Gaffé Dblpgixeaie}; Fernand Boéri {Fernand Boéri Dblpabxbfgc}
+Validation Platform for a P1394a OHCI-Link Layer Synthesizable Core (With a PCI Bus Interface) | A. V. Hariharakrishnan {A. V. Hariharakrishnan Dblpihxbheg}; Simon Johney {Simon Johney Dblpjcxciag}
+FPGA Implementation of Wavelet Packet Transform with Reconfigurable Tree Structure | María A. Trenas {María A. Trenas Dblpafxdbih}; Juan López {Juan López Dblpdjxbghc}; Emilio L. Zapata {Emilio L. Zapata Dblpzxemiliolzapata}
+Constant Coefficient Multiplication in FPGA Structures | Kazimierz Wiatr {Kazimierz Wiatr Dblpbexbjea}; Ernest Jamro {Ernest Jamro Dblpgixeich}
+FPGA Based Systems with Linear and Non-Linear Signal Processing Capabilities | Luigi Carro {Luigi Carro Dblpcfxfcbe}; Denis Teixeira Franco {Denis Teixeira Franco Dblpbixeaga}
+Memory Architecture for Parallel Line Drawing Based on Non Incremental Algorithm | Pere Marès Martí {Pere Marès Martí Dblpffxebi}; Antonio B. Martínez Velasco {Antonio B. Martínez Velasco Dblpefxcaji}
+Scalable Hardware-Algorithm for Mark-Sweep Garbage Collection | Witawas Srisa-an {Witawas Srisa-an Dblphcxebha}; Chia-Tien Dan Lo {Chia-Tien Dan Lo Dblpgfxgcjd}; J. Morris Chang {J. Morris Chang Dblpdaxdjie}
+The Impact of Recent DRAM Architectures on Embedded Systems Performance | Matthias Gries {Matthias Gries Dblpeexbcfc}
+Power-Efficient Value Speculation for High-Performance Microprocessors | Rafael A. Moreno {Rafael A. Moreno Dblpadxcgc}; Luis Piñuel {Luis Piñuel Dblpejxbjgh}; Silvia Del Pino {Silvia Del Pino Dblpcaxhh}; Francisco Tirado {Francisco Tirado Dblpaaxdgaa}
+Techniques for Improving Timing Convergence of Advanced Microprocessors | Shervin Hojat {Shervin Hojat Dblpedxeae}; Paul Kartschoke {Paul Kartschoke Dblpdixeacg}
+Counter Based Superscalar Instruction Issuing | Sorin Cotofana {Sorin Cotofana Dblpcxsorincotofana}; Ben H. H. Juurlink {Ben H. H. Juurlink Dblpicxccic}; Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}
+Influence of High-Level Program Structures on Branch Prediction Accuracy | Afshin Ganjoo {Afshin Ganjoo Dblpefxchcf}; Nian-Feng Tzeng {Nian-Feng Tzeng Dblpicxeich}
+Parallel Architecture for Conversion of NURBS Curves to Bézier Curves | Paula N. Mallón {Paula N. Mallón Dblpbgxjfi}; Montserrat Bóo {Montserrat Bóo Dblphjxdjdh}; Javier D. Bruguera {Javier D. Bruguera Dblpijxiag}
+Advanced POC Model-Based Java Instruction Folding Mechanism | Austin Kim {Austin Kim Dblpihxdbfj}; J. Morris Chang {J. Morris Chang Dblpdaxdjie}
+Multi-Objective Genetic Scheduling Algorithm with Respect to Allocation in High-Level Synthesis | Gregor Papa {Gregor Papa Dblpijxhfi}; Jurij Silc {Jurij Silc Dblpggxehg}
+The ManArray( Embedded Processor Architecture | Gerald G. Pechanek {Gerald G. Pechanek Dblpedxcbfb}; Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}
+Reliability Analysis of a Self-Repairing Embryonic Machine | Cesar Ortega-Sanchez {Cesar Ortega-Sanchez Dblpjexcage}; Andrew M. Tyrrell {Andrew M. Tyrrell Dblptxamtyrrell}; Daniel Mange {Daniel Mange Dblpefxcdgi}; André Stauffer {André Stauffer Dblpcfxejic}; Gianluca Tempesti {Gianluca Tempesti Dblptxgtempesti}
+Development of Programmable Architecture for Base-Band Processing | Simon Leung {Simon Leung Dblpjaxeggb}; Adam Postula {Adam Postula Dblphaxbidg}; Ahmed Hemani {Ahmed Hemani Dblpecxfbdc}
+Achieving Minimal and Deterministic Interrupt Execution in Stack-Based Processor Architectures | Chris Bailey {Chris Bailey Dblpdcxbiiiyc}
+Designing Competitive Coherence Protocols Taking Advantage of Reuse Information | Julio Sahuquillo {Julio Sahuquillo Dblpfjxggej}; Ana Pont {Ana Pont Dblpibxibb}
+Improving Binary Compatibility in VLIW Machines through Compiler Assisted Dynamic Rescheduling | Morteza Biglari-Abhari {Morteza Biglari-Abhari Dblpdaxcbhd}; Kamran Eshraghian {Kamran Eshraghian Dblpdcgxgiaa}; Michael J. Liebelt {Michael J. Liebelt Dblpdhxebgi}
+Designing High-Speed Asynchronous Pipelines | Stefania Perri {Stefania Perri Dblpccxgejc}; Pasquale Corsonello {Pasquale Corsonello Dblpfcxehbi}; Giuseppe Cocorullo {Giuseppe Cocorullo Dblpdgxbifb}
+Complex Streamed Instructions: Introduction and Initial Evaluatio | Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}; Ben H. H. Juurlink {Ben H. H. Juurlink Dblpicxccic}; Edwin A. Hakkennes {Edwin A. Hakkennes Dblpiexcdgg}
+Parameterized Reusable Component Library Methodology | Rupesh S. Shelar {Rupesh S. Shelar Dblpaexdhcj}; Sacheendra Nath {Sacheendra Nath Dblpaixdbaj}; Jagmohan S. Nanaware {Jagmohan S. Nanaware Dblpajxbgib}
+IP Reuse VLSI Architecture for Low Complexity Fast Motion Estimation in Multimedia Applications | Luca Fanucci {Luca Fanucci Dblpcfxbdji}; Sergio Saponara {Sergio Saponara Dblpjhxbdae}; Andrea Cenciotti {Andrea Cenciotti Dblphexbbgg}
+Design Reuse by Modularity: A Scalable Dynamical (Re)Configurable Multiprocessor System | Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Nicole Drechsler {Nicole Drechsler Dblpdxnicoledrechsler}; Elke Mackensen {Elke Mackensen Dblpffxdcjg}; Tobias Schubert {Tobias Schubert Dblpibxcajiyb}; Bernd Becker {Bernd Becker Dblpbxberndbecker}
+@invited SystemC based Hardware Synthesis Becomes Reality | Heinz-Josef Schlebusch {Heinz-Josef Schlebusch Dblpjfxgcef}
+Simulation Meets Verification: Checking Temporal Properties in SystemC | Dirk W. Hoffmann {Dirk W. Hoffmann Dblphaxfhab}; Jürgen Ruf {Jürgen Ruf Dblpbcxgjch}; Thomas Kropf {Thomas Kropf Dblpijxggde}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}
+A Fast Method to Optimize Network Resources for Video on Demand Transmission | Enrique Hernández-Orallo {Enrique Hernández-Orallo Dblpcexgcea}; Joan Vila i Carbó {Joan Vila i Carbó Dblpdjxbfah}
+On the Use and Calculation of the Hurst Parameter with MPEG Videos Data Traffic | Juan-Carlos Cano {Juan-Carlos Cano Dblpadxgjh}; Pietro Manzoni {Pietro Manzoni Dblpccxcjgh}
+A Multimedia Synchronization Protocol for Multicast Group | Abderrahim Benslimane {Abderrahim Benslimane Dblpifxjge}

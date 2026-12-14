@@ -1,0 +1,73 @@
+# DSD 2001
+# source: https://dblp.org/db/conf/dsd/
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+Header Compression in Handel-C - An Internet Application and a New Design Language | Kjell Torkelsson {Kjell Torkelsson Dblpaixhbf}; Johan Ditmar {Johan Ditmar Dblpcfxehdb}
+A Multi-Lingual Synthesis and Verification Environment | George Economakos {George Economakos Dblpfhxfajg}; Stergios Stergiou {Stergios Stergiou Dblpbcxgaab}; George K. Papakonstantinou {George K. Papakonstantinou Dblpiixcagj}; Vassilios Zoukos {Vassilios Zoukos Dblpbgxcfii}
+A Design Methodology for High Performance IC's: Wireless Broadband Radio Baseband Case Study | Volker Aue {Volker Aue Dblpddxcccj}; Johannes Kneip {Johannes Kneip Dblphfxffjd}; Matthias Weiss {Matthias Weiss Dblpcexbjfh}; Michael Bolle {Michael Bolle Dblpgaxgjgb}; Gerhard P. Fettweis {Gerhard P. Fettweis Dblpfxgfettweis}
+Application of Decision-Making Method for Architecture Selection of ADSL Modem | Juha-Pekka Soininen {Juha-Pekka Soininen Dblpbcxcdbi}; Sandrine Boumard {Sandrine Boumard Dblpbcxebaf}; Tommi Salminen {Tommi Salminen Dblpicxeaaj}; Hannu Heusala {Hannu Heusala Dblpccxddge}
+Effective and Efficient FPGA Synthesis through Functional Decomposition Based on Information Relationship Measures | Lech Józwiak {Lech Józwiak Dblpahxfada}; Artur Chojnacki {Artur Chojnacki Dblpiexcghj}
+Practical Aspects of Logic Synthesis Based on Functional Decomposition | Mariusz Rawski {Mariusz Rawski Dblpijxgfea}; Rafal Rzechowski {Rafal Rzechowski Dblphbxfidg}; Zbigniew Jachna {Zbigniew Jachna Dblpgfxbfdg}; Ireneusz Brzozowski {Ireneusz Brzozowski Dblpdbxcad}
+Fast and Compact Sequential Circuits through the Information-Driven Circuit Synthesis | Lech Józwiak {Lech Józwiak Dblpahxfada}; Artur Chojnacki {Artur Chojnacki Dblpiexcghj}; Aleksander Slusarczyk {Aleksander Slusarczyk Dblpcfxia}
+Greedy_IIP: Partitioning Large Graphs by Greedy Iterative Improvement | Bernd Becker {Bernd Becker Dblpbxberndbecker}; Thomas Eschbach {Thomas Eschbach Dblpedxgidg}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Wolfgang Günther {Wolfgang Günther Dblpgjxecebyb}
+@invited Combining Languages in Embedded System Design | Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+Hierarchical Modeling and Verification of Embedded Systems | Luis Alejandro Cortés {Luis Alejandro Cortés Dblpegxfaj}; Petru Eles {Petru Eles Dblpexpetrueles}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+Minimization of OPKFDDs Using Genetic Algorithms | Migyoung Jung {Migyoung Jung Dblpacxddbe}; Gueesang Lee {Gueesang Lee Dblpaexbabe}; Sungju Park {Sungju Park Dblpigxdeba}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+An Approach to Minimization of Decision Diagrams  | Pawel Kerntopf {Pawel Kerntopf Dblpifxebga}
+Synthesis of ASM-based Self-Checking Controllers | Ilya Levin {Ilya Levin Dblpjixfbe}; Vladimir Sinelnikov {Vladimir Sinelnikov Dblpgaxbdgc}; Mark G. Karpovsky {Mark G. Karpovsky Dblpgcxbeed}
+Two-Criterial Constraint-Driven FSM State Encoding for Low Power | Manfred Koegst {Manfred Koegst Dblpbhxfgff}; Steffen Rülke {Steffen Rülke Dblpgcxcfdf}; Günter Franke {Günter Franke Dblpejxdbhi}; Maria J. Avedillo {Maria J. Avedillo Dblpchxbifd}
+@invited Reconfigurable Computing at Xilinx | Steven A. Guccione {Steven A. Guccione Dblpgxstevenaguccione}
+Reconfigurable Computing: A New Business Model and its Impact on SoC Design | Reiner W. Hartenstein {Reiner W. Hartenstein Dblphxrwhartenstein}
+Design and Implementation of Reconfigurable Processor for Problems of Combinatorial Computations | Iouliia Skliarova {Iouliia Skliarova Dblpedxbaa}; António de Brito Ferrari {António de Brito Ferrari Dblpahxefdd}
+Optimisation of PPMC Model for Hardware Implementation | Claudia Feregrino-Uribe {Claudia Feregrino-Uribe Dblpfxcferegrinou}; S. R. Jones {S. R. Jones Dblpafxebfe}
+Traffic Scheduling Coprocessor with Schedulability Analysis Capability | Ernesto Martins {Ernesto Martins Dblpcjxfejg}; José Alberto Fonseca {José Alberto Fonseca Dblpihxdjc}
+A Run-Time Support Environment for Reconfigurable Systems | L. Bubb {L. Bubb Dblpbdxbfdd}; Martyn Edwards {Martyn Edwards Dblpcjxifi}; Peter Green {Peter Green Dblpgcxfhbeyb}; C. Pimlott {C. Pimlott Dblpgjxdahh}; K. Rees {K. Rees Dblphhxebdb}; M. Stewart {M. Stewart Dblpjexbfie}; A. Taylor {A. Taylor Dblpggxcdeg}; M. Vakondios {M. Vakondios Dblpgbxfdbe}; J. Yates {J. Yates Dblpjixdjcf}
+An Improved Input-Output Encoding Approach for Functional Decomposition | Muthukumar Venkatesan {Muthukumar Venkatesan Dblpmxvenkatesanmuthukumar}
+Level Assignment for Displaying Combinational Logic | Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Wolfgang Günther {Wolfgang Günther Dblpgjxecebyb}; Lothar Linhard {Lothar Linhard Dblpcfxccdb}; Gerhard Angst {Gerhard Angst Dblphcxcadg}
+System Modeling in the COSMA Environment | Wiktor B. Daszczuk {Wiktor B. Daszczuk Dblpefxcajj}; Waldemar Grabski {Waldemar Grabski Dblpbfixdbbb}; Jerzy Miescicki {Jerzy Miescicki Dblpgbxgaf}; Jacek Wytrebowicz {Jacek Wytrebowicz Dblpafxheg}
+Evaluation of Temporal Formulas Based on "Checking by Spheres" | Wiktor B. Daszczuk {Wiktor B. Daszczuk Dblpefxcajj}
+Applying Formal Verification with Protocol Compiler | Christian Stangier {Christian Stangier Dblpbdxedej}; Ulrich Holtmann {Ulrich Holtmann Dblpbdxciib}
+Synthesis of Sequential Circuits on Programmable Logic Devices Based on New Models of Finite State Machines | Valeri Solovjev {Valeri Solovjev Dblpiixcefj}
+Dynamic Branch Prediction Using Neural Networks | Gordon B. Steven {Gordon B. Steven Dblphexcfeh}; Rubén Anguera {Rubén Anguera Dblphaxfjah}; Colin Egan {Colin Egan Dblpafxcbhi}; Fleur L. Steven {F.L. Steven Dblpgcxfebc}; Lucian N. Vintan {Lucian N. Vintan Dblpfdxcibb}
+Applying Caching to Two-Level Adaptive Branch Prediction | Colin Egan {Colin Egan Dblpafxcbhi}; Gordon B. Steven {Gordon B. Steven Dblphexcfeh}; Won Shim {Won Shim Dblpifxdbji}; Lucian N. Vintan {Lucian N. Vintan Dblpfdxcibb}
+Experimental Evaluation of CPU Performance Features | Janusz Sosnowski {Janusz Sosnowski Dblpaixccea}; Rafal Jurkiewicz {Rafal Jurkiewicz Dblpgaxbed}; J. Nowicki {J. Nowicki Dblpaaxbibc}
+A Comparison of Five Different Multiprocessor SoC Bus Architectures | Kyeong Keol Ryu {Kyeong Keol Ryu Dblpidxcdje}; Eung S. Shin {Eung S. Shin Dblpecxcjf}; Vincent John Mooney III {Vincent John Mooney III Dblpmxvincentjohnmooneyiii}
+A HW/SW Codesign Framework Based on Distributed DSP Virtual Machines | Christian Kreiner {Christian Kreiner Dblpehxeefc}; Christian Steger {Christian Steger Dblpfaxecdd}; Egon Teiniker {Egon Teiniker Dblpdexjj}; Reinhold Weiss {Reinhold Weiss Dblpidxgche}
+Synthesis of Conditional Behaviors Using Hierarchical Conditional Dependency Graphs and Constraint Logic Programming | Krzysztof Kuchcinski {Krzysztof Kuchcinski Dblphixbcid}; Christophe Wolinski {Christophe Wolinski Dblpjfxbfje}
+Test Generation and Fault Simulation Methods on the Basis of Cubic Algebra for Digital Devices | Vladimir Hahanov {Vladimir Hahanov Dblpadxjab}; Anna Babich {Anna Babich Dblpeixdfcg}
+Self-Testing of User-Programmed FPGAs Based on the Concept of Linear Segments | Pawel Tomaszewicz {Pawel Tomaszewicz Dblpdjxchac}; Mariusz Rawski {Mariusz Rawski Dblpijxgfea}
+@invited Fundamentals of Reversible Logic and Computing | Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Pawel Kerntopf {Pawel Kerntopf Dblpifxebga}
+Regular Realization of Symmetric Functions Using Reversible Logic | Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Malgorzata Chrzanowska-Jeske {Malgorzata Chrzanowska-Jeske Dblpdcxdgic}; Alan Mishchenko {Alan Mishchenko Dblpfaxjhg}; Xiaoyu Song {Xiaoyu Song Dblpfixdeej}; Anas Al-Rabadi {Anas Al-Rabadi Dblpegxegei}; Bart Massey {Bart Massey Dblpmxbartoncmassey}; Pawel Kerntopf {Pawel Kerntopf Dblpifxebga}; Andrzej Buller {Andrzej Buller Dblpiaxedij}; Lech Józwiak {Lech Józwiak Dblpahxfada}; Alan J. Coppola {Alan J. Coppola Dblpgexgifg}
+Rotating Ultrasonic Signal Vectors with a Word-Parallel CORDIC Processor | Andrew P. Paplinski {Andrew P. Paplinski Dblppxappaplinski}; Nandita Bhattacharjee {Nandita Bhattacharjee Dblpfdxbbcj}; Charles Greif {Charles Greif Dblpfgxcja}
+FPGA Implementation of a Faithful Polynomial Approximation for Powering Function Computation | José-Alejandro Piñeiro {José-Alejandro Piñeiro Dblpjixjhc}; Javier D. Bruguera {Javier D. Bruguera Dblpijxiag}; Jean-Michel Muller {Jean-Michel Muller Dblpcgxfbbd}
+Cork Stopper Classification Using FPGAs and Digital Image Processing Techniques | Miguel A. Vega-Rodríguez {Miguel A. Vega-Rodríguez Dblpvxmiguelavegarodriguez}; Juan Manuel Sánchez-Pérez {Juan Manuel Sánchez-Pérez Dblpjixgdbb}; Juan Antonio Gómez Pulido {Juan Antonio Gómez Pulido Dblpeaxdddh}
+Pipelining Considerations for an FPGA Case | Oswaldo Cadenas {Oswaldo Cadenas Dblpbcaxjfah}; Graham M. Megson {Graham M. Megson Dblpmxgrahammmegson}
+Very High (Over 40 Gb/s) Speed Circuits for Optical Communications - Design Methodolgy and Application Examples | Agnieszka Konczykowska {Agnieszka Konczykowska Dblpjdxgjbi}
+On the Optimization Power of Redundancy Addition and Removal for Sequential Logic Optimization | Enrique San Millán {Enrique San Millán Dblpebxbfjg}; Luis Entrena {Luis Entrena Dblpexluisentrena}; José Alberto Espejo {José Alberto Espejo Dblpgcxgbei}
+On the Use of Mutations in Boolean Minimization | Petr Fiser {Petr Fiser Dblpfcxbfdd}; Jan Hlavicka {Jan Hlavicka Dblpajxcdia}
+Evaluation of Delay Fault Testability of LUT Functions for Improved Efficiency of FPGA Testing | Andrzej Krasniewski {Andrzej Krasniewski Dblpjbxdbhc}
+Fast Test Cost Calculation for Hybrid BIST in Digital Systems | Elmet Orasson {Elmet Orasson Dblpcexfdjf}; Rein Raidma {Rein Raidma Dblpfdxbaaj}; Raimund Ubar {Raimund Ubar Dblpddxfda}; Gert Jervan {Gert Jervan Dblpehxebde}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+Test Strategies on Functionally Partitioned Module-Based Programmable Architecture for Base-Band Processing | Simon Leung {Simon Leung Dblpjaxeggb}; Adam Postula {Adam Postula Dblphaxbidg}; Ahmed Hemani {Ahmed Hemani Dblpecxfbdc}
+Design of a Faithful LNS Interpolator | Mark G. Arnold {Mark G. Arnold Dblpfgxbjde}
+Architectural Design of a Fast Floating-Point Multiplication-Add Fused Unit Using Signed-Digit Addition | Chichyang Chen {Chichyang Chen Dblpeixdeji}; Liang-An Chen {Liang-An Chen Dblpcixgda}; Jih-Ren Cheng {Jih-Ren Cheng Dblpahxdhac}
+High-Performance Floating Point Divide | Albert A. Liddicoat {Albert A. Liddicoat Dblpcgxbfhh}; Michael J. Flynn {Michael J. Flynn Dblpfxmichaeljflynn}
+An Assesment of FPGA Suitability for Implementation of Real-Time Motion Estimation | Andrzej Ryszko {Andrzej Ryszko Dblpdjxdcjf}; Kazimierz Wiatr {Kazimierz Wiatr Dblpbexbjea}
+Portable Acquisition System for Measurements of Pressures, Temperatures and Humidity in Lower Limb Prosthesis | Giuseppe Coldani {Giuseppe Coldani Dblpiexjhcf}; Giovanni Danese {Giovanni Danese Dblpgcxbdha}; Roberto Gandolfi {R. Gandolfi Dblpccxfahe}; P. Ghidetti {P. Ghidetti Dblpcaxfehd}; Francesco Leporati {Francesco Leporati Dblpjfxbgf}; Remo Lombardi {Remo Lombardi Dblpccxjhcc}
+A MIMD-Based Multi Threaded Real-Time Processor for Pattern Recognition | F. Lesser {F. Lesser Dblpbfxfjed}; Jan de Cuveland {Jan de Cuveland Dblpfgxgcfb}; Volker Lindenstruth {Volker Lindenstruth Dblpicxbjgj}; C. Reichling {C. Reichling Dblpcixcddh}; R. Schneider {R. Schneider Dblpadxcgic}; M. W. Schulz {M. W. Schulz Dblpafxbeie}
+Synchronizing a High-Speed SIMD Processor Array | Stefan Lund {Stefan Lund Dblpjexghcg}; Lars Bengtsson {Lars Bengtsson Dblpifxcfib}
+Pipelined Genetic Architecture with Fitness on the Fly | Aitor Ibarra {Aitor Ibarra Dblpaixggij}; Juan Lanchares {Juan Lanchares Dblpejxeebc}; José Ignacio Hidalgo {José Ignacio Hidalgo Dblpjbxfeej}; F. Saenz {F. Saenz Dblpbgxbggi}
+A Wireless Interconnection Network for Parallel Processing | Jacek Marczynski {Jacek Marczynski Dblpbhxedgd}; Daniel Tabak {Daniel Tabak Dblpjexia}
+Improving Single-Thread Fetch Performance on a Multithreaded Processor | Juan C. Moure {Juan C. Moure Dblpfjxfebd}; R. B. García {R. B. García Dblpcixecfe}; Dolores Rexachs {Dolores Rexachs Dblpjdxbiej}; Emilio Luque {Emilio Luque Dblpjcxejec}
+An Implementation of an Embedded Microprocessor Core with Support for Executing Byte Compiled Java Code | Øyvind Strøm {Øyvind Strøm Dblpggxeeij}; Einar J. Aas {Einar J. Aas Dblpfhxdhgd}
+Adaptability, Extensibility, and Flexibility in Real-Time Operating Systems | Pramote Kuacharoen {Pramote Kuacharoen Dblpcixfjj}; Tankut Akgul {Tankut Akgul Dblpchxdaae}; Vincent John Mooney {Vincent John Mooney III Dblpmxvincentjohnmooneyiii}; Vijay K. Madisetti {Vijay K. Madisetti Dblpdexdgdj}
+Timing Driven Wiring on an Advanced Microprocessor | Paul Kartschoke {Paul Kartschoke Dblpdixeacg}; Stephen F. Geissler {Stephen F. Geissler Dblpjhxcefj}
+Interconnect-Driven Short-Circuit Power Modeling | Daniel Eckerbert {Daniel Eckerbert Dblphhxfigh}; Per Larsson-Edefors {Per Larsson-Edefors Dblpiaxdhbc}
+Transistor Chainning with Integrated Dynamic Folding for 1-D Leaf Cell Synthesis | Krzysztof S. Berezowski {Krzysztof S. Berezowski Dblpaexfdbg}
+A Global Routing Technique for Wave-Steering Design Methodology | Nobuo Funabiki {Nobuo Funabiki Dblpdbxgadj}; Amit Singh {Amit Singh Dblpdjxejiayb}; Arindam Mukherjee {Arindam Mukherjee Dblpjdxfdfgyb}; Malgorzata Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}
+Synchronizing Low-Cost Energy Aware Sensors in a Short-range Wireless Cell | Mikael M. Nordman {Mikael M. Nordman Dblpadxcefd}; Wojciech E. Kozlowski {Wojciech E. Kozlowski Dblpdexbdjb}; Olavi Vähämäki {O. Vahamaki Dblpeixdcdj}
+A Multiple Context Reconfigurable Functional Unit | Michael C. Miller {Michael C. Miller Dblpfixgigf}; Daniel Tabak {Daniel Tabak Dblpjexia}
+FPGA Based Controller for Heterogeneous Image Processing System | Marek Gorgon {Marek Gorgon Dblpcjxfdab}; Jaromir Przybylo {Jaromir Przybylo Dblpcbxdgg}
+FPGA Implementation of Addition as a Part of the Convolution | Ernest Jamro {Ernest Jamro Dblpgixeich}; Kazimierz Wiatr {Kazimierz Wiatr Dblpbexbjea}
+Genetic Programming in FPGA Implementation of Addition as a Part of the Convolution | Ernest Jamro {Ernest Jamro Dblpgixeich}; Kazimierz Wiatr {Kazimierz Wiatr Dblpbexbjea}
