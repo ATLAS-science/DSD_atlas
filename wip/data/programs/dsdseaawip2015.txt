@@ -1,0 +1,32 @@
+# DSD/SEAA 2015 Work in Progress (WiP) sessions
+# source: https://paginas.fe.up.pt/~dsd-seaa-2015/program/dsd-sessions-schedule/ and .../seaa-sessions-schedule/ (web.archive.org copies, read 2026-12-14)
+# August 26-28, 2015, Funchal, Madeira, Portugal. One WiP session in each programme, both on August 28; WiP papers are in a separate "Work in Progress" proceedings volume (not in IEEE Xplore, not in dblp).
+@session Work in Progress (DSD) | Erwin Grosspietsch
+Towards an Interactive Dependability-Aware Design Space Exploration | Stefan Scharoba {Stefan Scharoba Dblpbgcxdeei}; Heinrich Theodor Vierhaus {Heinrich Theodor Vierhaus Dblpgexbchf}
+Experience with Monitoring Embedded Systems | Janusz Sosnowski {Janusz Sosnowski Dblpaixccea}; Marcin Iwínski
+On Identification of XOR Gates in AIGs | Ivon Hálacek; Petr Fiser {Petr Fiser Dblpfcxbfdd}; Jan Schmidt {Jan Schmidt Dblpedxfiic}
+Adaptive-Reactive Cooperative System for Object Identification | Mónica Villaverde {Monica Villaverde Dblpbfexfajh}; David Pérez; Félix Moreno {Félix Moreno Dblpcixecfc}
+Towards an Adaptive Hardware Parallel Particle Filter | David Pérez; Mónica Villaverde {Monica Villaverde Dblpbfexfajh}; Félix Moreno {Félix Moreno Dblpcixecfc}
+Visible Light Communication Transceiver with On-Off Keying Modulation for on Board Automotive Dataloggers | Alessandro Fontanella {Alessandro Fontanella Dblpcbixgefb}; Gino Mario Bertolotti; Giovanni Danese {Giovanni Danese Dblpgcxbdha}; Francesco Leporati {Francesco Leporati Dblpjfxbgf}
+TCP/IP Packet Analyzer on a Zynq Platform | Benjamín Vega; Pedro P. Carballo {Pedro P. Carballo Dblpffxbefd}; Pédro Hérnandez-Férnandez {Pedro Hernandez-Fernandez Dblpbdfxhibd}; Adrián Domínguez {Adrián Domínguez Dblpbcgxeaed}; Antonio Nunez {Antonio Núñez Dblpbdxdjga}
+Exploiting Paravirtualization to Support Time and Space Isolation in Multi-Core Platforms for the Avionic Domain | Dante Casalena; Fabio Federici {Fabio Federici Dblpabxbbcbd}; Luigi Pomante {Luigi Pomante Dblpgaxcia}; Giacomo Valente {Giacomo Valente Dblpbgjxcdhb}; Danilo Andreetti; Dario Pascucci {Dario Pascucci Dblpjjxcjaj}
+Enhancing a FPGA-Based SMP Embedded Platform with OpenMP Support and Unobtrusive System Monitor | Vittoriano Muttillo {Vittoriano Muttillo Dblpbfaxcacf}; Fabio Federici {Fabio Federici Dblpabxbbcbd}; Luigi Pomante {Luigi Pomante Dblpgaxcia}; Giacomo Valente {Giacomo Valente Dblpbgjxcdhb}; Marco Faccio {Marco Faccio Dblpjaxedag}
+Software-Backed Caching and Virtual Addressing for Generated Accelerators in SoC FPGAs | Gerald Hempel {Gerald Hempel Dblpagxdehe}; Markus Vogt {Markus Vogt Dblpbcbxbhfg}; Jeronimo Castrillon {Jerónimo Castrillón Dblpaexfdch}; Christian Hochberger {Christian Hochberger Dblphxchristianhochberger}
+Optimising the Reset Functionality of Arduino Boards through Firmware Modification | Steffen Thielemans {Steffen Thielemans Dblpbdgxjhgc}; Maite Bezurnatea; Jaques Tiberghien; Abdellah Touhafi {Abdellah Touhafi Dblpcaxbfff}; Kris Steenhaut {Kris Steenhaut Dblpijxbjdf}
+Measurement Techniques for an Experimental Wireless Sensor Network Testbed | Maite Bezurnatea; Jaques Tiberghien; Kris Steenhaut {Kris Steenhaut Dblpijxbjdf}
+@session Work in Progress (SEAA) | Konrad Kloeckner
+Predicting the Effort for Functional Safety in Product Lines | Stephan Baumgart {Stephan Baumgart Dblpbfaxddji}; Ditmar Parmeza {Ditmar Parmeza Dblpbeexhhai}
+Predicting Fault-Prone Methods Focusing on the Combination of Inner Comments and Documentation Comments | Hirohisa Aman {Hirohisa Aman Dblpcbxfjdj}; Sousuke Amasaki {Sousuke Amasaki Dblpihxejfe}; Takashi Sasaki {Takashi Sasaki Dblpffxgjab}; Minoru Kawahara {Minoru Kawahara Dblpdjxbaaf}
+Consistency Verification of State Machine Diagrams and Sequence Diagrams Using FDR | Tomoyuki Yokogawa {Tomoyuki Yokogawa Dblpdaxegha}; Sousuke Amasaki {Sousuke Amasaki Dblpihxejfe}; Nao Igawa {Nao Igawa Dblpccbxagbh}; Yoichiro Sato {Yoichiro Sato Dblpfjxdebc}; Kazutami Arimoto {Kazutami Arimoto Dblpijxbih}; Hisashi Miyazaki {Hisashi Miyazaki Dblpbbjxaacd}
+Formalization of Business Rules in Decision Making Process | Eva Zámecniková {Eva Zámecníková Dblpccbxhjec}; Jitka Krelíková
+Software Test Process Adherent to Lean Concepts | Dalvanira Santos Silva; Ana Paula C. C. Furtado
+Testing Continuous Deployment with Lightweight Multi-Platform Throw-Away Containers | Christian Berger {Christian Berger Dblpjixejjgyb}
+OATS: An Automated Test System for OpenOCD | Luigi Pomante {Luigi Pomante Dblpgaxcia}; Ivan De Cesaris {Ivan De Cesaris Dblpcfbxhbeb}; Stefano Dell´Osa
+A Model-to Model Transformation Approach at Mechatronics-Based E/E System Design | Harald Sporer {Harald Sporer Dblpbgbxabdi}; Georg Macher {Georg Macher Dblpbfdxbcjh}; Christian Kreiner {Christian Kreiner Dblpehxeefc}; Eugen Brenner {Eugen Brenner Dblpgexdjda}
+Towards Dynamic Planning for Cyber Physical Systems | Aneta Vulgarakis Feljan {Aneta Vulgarakis Dblpbhaxadib}; Mahesh Babu Jayaraman {Mahesh Babu Jayaraman Dblpbhhxfgda}; Ramamurthy Badrinath {Ramamurthy Badrinath Dblpecxcgig}
+A Novel Method for Fast Evaluation of Cyber-Physical Systems in Compliance with Functional Safety | Ralph Weissnegger {Ralph Weissnegger Dblpbhdxhjdh}; Christian Kreiner {Christian Kreiner Dblpehxeefc}; Markus Pistauer {Markus Pistauer Dblpddxdjjd}; Christian Steger {Christian Steger Dblpfaxecdd}
+Change Impact Analysis in System Families | Christopher Brink {Christopher Brink Dblpbbhxibcb}; Philip Heisig; Sabine Sachweh {Sabine Sachweh Dblpbjxggj}
+Model-Driven Architecture for the Internet of Things | Florian Rademacher {Florian Rademacher Dblpbghxfaaa}; Martin Peters {Martin Peters Dblpbbhxibdb}; Sabine Sachweh {Sabine Sachweh Dblpbjxggj}
+Mining for Project Management Skills in Social Enterprise Networks | Panos Fitsilis {Panos Fitsilis Dblpeixecae}; Vassilis Gerogiannis {Vassilis C. Gerogiannis Dblphfxfdfe}; Leonidas Anthopoulos
+Socially-Related Human Resource Allocation in Software Projects | Anthony Karageorgos {Anthony Karageorgos Dblpijxfdii}; Elli Rapti {Elli Rapti Dblpbdfxajei}; Vassilis Gerogiannis {Vassilis C. Gerogiannis Dblphfxfdfe}
+Multi-Objective Scheduling of Software Project Portfolio Using Intelligent-Based Algorithms | Dimitrios Tselios {Dimitrios C. Tselios Dblpbjxhbfj}; Pandelis Ipsilandis {Pandelis G. Ipsilandis Dblpjexfhgh}

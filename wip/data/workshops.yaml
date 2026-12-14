@@ -1,0 +1,27 @@
+# The Work in Progress (WiP) sessions of the Euromicro conferences DSD (Digital System Design) and SEAA
+# (Software Engineering and Advanced Applications), which are always held together: same place, same days.
+# The WiP session is a special session of both conferences, with one call for papers and its own
+# proceedings volume (since 2023 the WiPiEC Journal). Until 2018 it ran as two parts, one in the
+# programme of each conference; from 2020 it is one session for both.
+# Only the years whose WiP programme or proceedings were found are listed (2012, 2015-2018, 2020, 2023-2026).
+#
+# n        number in this list (the WiP session has no official numbers)
+# year     year it took place
+# dates    dates of DSD/SEAA that year
+# place    city and country
+# web      where the WiP papers were read (programme of the conferences or the WiPiEC Journal issue)
+# program  the file in wip/data/programs/ with its papers
+# checked  true when the WiP papers were read on the programme or the proceedings
+# host     the two conferences the session belongs to: in the joint atlas its galaxy lies between the
+#          DSD and the SEAA galaxies
+
+- {n: 1, year: 2012, dates: "September 5-8, 2012", place: "Çeşme, İzmir, Turkey", web: "https://uphf.fr/congres/dsd2012/program-dsd2012.pdf", program: "dsdseaawip2012.txt", checked: true, host: dsd seaa}
+- {n: 2, year: 2015, dates: "August 26-28, 2015", place: "Funchal, Madeira, Portugal", web: "https://paginas.fe.up.pt/~dsd-seaa-2015/program/index.html", program: "dsdseaawip2015.txt", checked: true, host: dsd seaa}
+- {n: 3, year: 2016, dates: "August 31 - September 2, 2016", place: "Limassol, Cyprus", web: "http://dsd-seaa2016.cs.ucy.ac.cy/index.php?p=Program", program: "dsdseaawip2016.txt", checked: true, host: dsd seaa}
+- {n: 4, year: 2017, dates: "August 30 - September 1, 2017", place: "Vienna, Austria", web: "https://dsd-seaa2017.ocg.at/program-details.html", program: "dsdseaawip2017.txt", checked: true, host: dsd seaa}
+- {n: 5, year: 2018, dates: "August 29-31, 2018", place: "Prague, Czech Republic", web: "https://dsd-seaa2018.fit.cvut.cz/main/?sec=wip", program: "dsdseaawip2018.txt", checked: true, host: dsd seaa}
+- {n: 6, year: 2020, dates: "August 26-28, 2020", place: "virtual event (organised from Kranj, Slovenia)", web: "https://dsd-seaa2020.um.si/program_files/sheet001.htm", program: "dsdseaawip2020.txt", checked: true, host: dsd seaa}
+- {n: 7, year: 2023, dates: "September 6-8, 2023", place: "Durrës, Albania", web: "https://wipiec.digitalheritage.me/index.php/wipiecjournal/issue/view/14", program: "dsdseaawip2023.txt", checked: true, host: dsd seaa}
+- {n: 8, year: 2024, dates: "August 28-30, 2024", place: "Paris, France", web: "https://wipiec.digitalheritage.me/index.php/wipiecjournal/issue/view/17", program: "dsdseaawip2024.txt", checked: true, host: dsd seaa}
+- {n: 9, year: 2025, dates: "September 10-12, 2025", place: "Salerno, Italy", web: "https://wipiec.digitalheritage.me/index.php/wipiecjournal/issue/view/19", program: "dsdseaawip2025.txt", checked: true, host: dsd seaa}
+- {n: 10, year: 2026, dates: "September 2-4, 2026", place: "Kraków, Poland", web: "https://wipiec.digitalheritage.me/index.php/wipiecjournal/issue/view/21", program: "dsdseaawip2026.txt", checked: true, host: dsd seaa}

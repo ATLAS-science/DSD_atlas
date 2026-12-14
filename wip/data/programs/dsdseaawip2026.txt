@@ -1,0 +1,20 @@
+# DSD/SEAA 2026 Work in Progress (WiP) session
+# source: WiPiEC Journal Special Issue Vol. 12 No. 2 (2026), https://wipiec.digitalheritage.me/index.php/wipiecjournal/issue/view/21 (read 2026-12-14)
+# September 2-4, 2026, Kraków, Poland. Since 2023 the WiP papers of DSD and SEAA are published together in the WiPiEC Journal (Works in Progress in Embedded Computing), not in IEEE Xplore and not in dblp.
+# GAP: no session chairs; the journal issue lists the papers only, not the order or split of the sessions.
+@session Work in Progress (WiP) |
+Autotuned Distribution of Multi-DNN Workloads on Multi-Accelerator SoCs | Federico Nicolás Peccia {Federico Nicolás Peccia Dblpddfxcfcc}; Avik Bhatnagar {Avik Bhatnagar Dblpdcbxaagg}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}
+Clock-glitch Fault Characterization by Timing Comparison with Laser Fault Injection | Ludovic Claudepierre {Ludovic Claudepierre Dblpbjjxahdi}; Edna Rocio Ferrucho-Alvarez; Laurent Le Brizoual; Laurent Pichon {Laurent Pichon Dblpdgcxjjha}
+Dolunay: Architectural Support for Independent Thread Scheduling in a RISC-V SIMT Accelerator | Ahmet Zahit Can; Erkan Uslu {Erkan Uslu Dblpbebxbjig}
+Operation Count as a Performance Predictor: An Empirical Study of Lightweight AEAD Schemes | Raphaël Wintersdorff {Raphaël Wintersdorff Dblpcgexagbd}; Renaud Pacalet {Renaud Pacalet Dblpcixhei}; Laurent Sauvage {Laurent Sauvage Dblpegxgefj}
+Instruction Flow Amplifier: A Novel Architecture for In-Order Processor Front-End Optimization | João Antônio Temochko Andre; Alexandre Beletti Ferreira {Alexandre Beletti Ferreira Dblpbjdxjjgd}
+A Dual-Head Model for Host based Intrusion Detection on System-Call traces | Matthias Dippold; Sofia Maragkou {Sofia Maragkou Dblpddhxbjac}; Matthias Wess {Matthias Wess Dblpbijxfgbf}; Thilo Sauter {Thilo Sauter Dblpcjxbhid}; Grigorios Chrysos {Grigorios Chrysos Dblphfxgbbhyb}; Sotiris Ioannidis {Sotiris Ioannidis Dblpddxcjdj}
+A Compiler-Aware Framework for Partitioned Neural Network Inference on FPGA DPUs | Federico Buccellato {Federico Buccellato Dblpeagxeefa}; Luca Mannini {Luca Mannini Dblpeeaxjaaf}; Corrado De Sio {Corrado De Sio Dblpcdfxadch}
+An Exploratory Study on Code Smells Detection and Refactoring using LLMs | Giorgia Paisi; Francesca Arcelli Fontana {Francesca Arcelli Fontana Dblpdgxegcd}; Bartosz Walter
+Microservice Decomposition using Many-Objective Optimization | Vadim Peczyński {Vadim Peczynski Dblpecgxfgec}; Joanna Szłapczyńska
+Knowledge Retrieval Architectures for AI-Assisted Software Development: From Static Context to Autonomous Development Agents | Norbert Fijałek; Ilona Bluemke {Ilona Bluemke Dblpgfxgcia}; Piotr Gawrysiak {Piotr Gawrysiak Dblpfexfhbc}
+SIAM DSL: Accessible Structured Text for Bridging the Architecture-Impact Gap in Cyber-Physical Production Systems | Stefan Biffl {Stefan Biffl Dblpbxstefanbiffl}; Tobias Bein {Tobias Bein Dblpedcxdhhi}; Sebastian Kropatschek {Sebastian Kropatschek Dblpbjgxhegj}; Kristof Meixner {Kristof Meixner Dblpcagxehif}; Arndt Lüder {Arndt Lüder Dblpdcxbhgb}
+Large Language Models for Software Architecture Design Support in Self-Adaptive Systems: Early Insights from an Exploratory Systematic Review | Nadeem Abbas; Nazia Shahzadi {Nazia Shahzadi Dblpdffxbddj}
+Study of PicoTDC Performance for FIT Detector Upgrade in ALICE Experiment at CERN | Łukasz Drzensla; Sebastian Koryciak {Sebastian Koryciak Dblpbhixafeg}; Olksandr Savchenko; Paweł Russek
+Design and Implementation of Three-stage RISC-V Microprocessor for Education | Jan Ber
+A Low-Power ADC-Free Resistive Sensor Readout Circuit for μC-Based Microsystems | João Maia Aguiar; José Machado da Silva {José Machado da Silva Dblphexgdhj}

@@ -1,0 +1,20 @@
+# DSD/SEAA 2017 Work in Progress (WiP) sessions
+# source: http://dsd-seaa2017.ocg.at/program-details.html (web.archive.org copy, read 2026-12-14)
+# August 30 - September 1, 2017, Vienna, Austria. One WiP session in each programme; WiP papers are in a separate "Work in Progress" proceedings volume (not in IEEE Xplore, not in dblp).
+@session WIP Session DSD | Erwin Grosspietsch
+Technological and Electrical Characteristics of High Temerature Schottky Diodes | A. Belous; M. Kutas; V. Solodukha; S. Shwedov; I. Lovshenko; V. Stempitsky
+Analysis of Analog Circuit of Biological Neuron | Ishu Sharma {Ishu Sharma Dblpcbaxhhdb}; Garima Joshi {Garima Joshi Dblpbicxgbib}; Vishal Sharma
+Enhanced ZUC Stream Cipher Based on a Hyperschaotic Controller System | Mahdi Madani {Mahdi Madani Dblpcaixjgib}; Ilyas Benkhaddra {Ilyas Benkhaddra Dblpcaixjgfi}; Camel Tanougast {Camel Tanougast Dblpfjxggge}; Salim Chitroub {Salim Chitroub Dblpadxeahd}; Loic Sieler {Loïc Siéler Dblpcafxeiac}
+Attack against Montgomery kP Implementation: Horizontal Address-Bit DPA ? | Ievgen Kabin {Ievgen Kabin Dblpbjcxfjfh}; Zoya Dyka {Zoya Dyka Dblpbexeghd}; Dan Kreiser {Dan Kreiser Dblpbcaxeaef}; Peter Langendorfer {Peter Langendörfer Dblplxpeterlangendorfer}
+HW/SW Co-Simulator for Embedded Heterogeneous Parallel Systems | D. Ciambrone; V. Muttillo {Vittoriano Muttillo Dblpbfaxcacf}; G. Valente {Giacomo Valente Dblpbgjxcdhb}; L. Pomante {Luigi Pomante Dblpgaxcia}
+CC4CS: A Unifying Statement-Level Performance Metric for HW/SW Technologies | V. Stoico {Vincenzo Stoico Dblpcbhxhcgc}; V. Muttillo {Vittoriano Muttillo Dblpbfaxcacf}; G. Valente {Giacomo Valente Dblpbgjxcdhb}; L. Pomante {Luigi Pomante Dblpgaxcia}; F. D. Antonio
+Towards Learning Humanoid Robot Control | Marek Danel {Marek Danel Dblpcfbxfccf}; Miroslav Skrbek {Miroslav Skrbek Dblpdhxgafb}
+Dynamic Reconfiguration as Countermeasure against DPA | Stanislav Jerabek {Stanislav Jerabek Dblpccixcead}; Jan Schmidt {Jan Schmidt Dblpedxfiic}; Martin Novotný {Martin Novotný Dblphaxbfce}
+Cyber Physical System for Stress Monitoring in Individuals and Groups | Radovan Stojanovic {Radovan Stojanovic Dblphcxfjef}; Andrej Skraba {Andrej Skraba Dblpfcxedgg}; Andrej Kolozvari {Andrej Kolozvari Dblpbhdxeihe}; Davorin Kofjac {Davorin Kofjac Dblpiixbaeb}; Vladimir Stanovov {Vladimir Stanovov Dblpbfbxhhie}; Eugene Semenkin {Eugene Semenkin Dblpcgxjjg}
+@session WIP Session SEAA | Konrad Kloeckner
+Problems of Software Development Documentation: A Survey | Clovis Holanda do Nascimento {Clóvis Holanda do Nascimento Dblpbgdxedfg}; Vinicius Cardoso Garcia {Vinicius Cardoso Garcia Dblpgxviniciuscardosogarcia}; Carlo Marcelo Revoredo; Ricardo Alexandre Afonso {Ricardo Alexandre Afonso Dblpbcjxcdaf}
+Social Influence in Agile Requirements Engineering | Lucas Gren {Lucas Gren Dblpbgfxbcef}
+Requirements Engineering Based on Automatically Mining of Online Data – Work in Progress | Huishi Yin {Huishi Yin Dblpbfaxjafe}; Dietmar Pfahl {Dietmar Pfahl Dblppxdietmarpfahl}
+c-RSL: A Context-Aware Software Requirement Specification Language | José Bocanegra {José Bocanegra Dblpgixehae}; Jaime Pavlich-Mariscal; Angela Carille-Ramos
+Experience-Based Calculation of Software Projects | Axel Kalenborn {Axel Kalenborn Dblpkxaxelkalenborn}; Anne Hess {Anne Hess Dblpbcixhbjf}; Michael Käs; Hartmut Schmitt {Hartmut Schmitt Dblpedxjjfi}
+A Metamodelling Ecosystem for Improving Healthy Life Style in Patient Self Management | Ludovico Iovino {Ludovico Iovino Dblphcxbbedj}

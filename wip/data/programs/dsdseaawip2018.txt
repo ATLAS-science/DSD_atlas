@@ -1,0 +1,21 @@
+# DSD/SEAA 2018 Work in Progress (WiP) session
+# source: https://dsd-seaa2018.fit.cvut.cz/main/DSD_2018_DetailedProgram.pdf and https://dsd-seaa2018.fit.cvut.cz/main/SEAA_2018_DetailedProgram.pdf (read 2026-12-14)
+# August 29-31, 2018, Prague, Czech Republic. The WiP special session of DSD and SEAA ran as two parts, one in each programme.
+# WiP papers are published in a separate "Work in Progress" proceedings volume (not in IEEE Xplore, not in dblp).
+@session WiP DSD - Work in Progress | Karl-Erwin Grosspietsch {Karl-Erwin Großpietsch Dblpibxgjid}
+On the White-Box Cryptography: Design and Integration of High Performance & Lightweight Encryption | Agamemnon Antoniadis; Nicolas Sklavos {Nicolas Sklavos Dblpfaxgjee}
+Integration of Partial Models of Multi-Agent Systems through Abstraction | Marina Rantanen Modeer {Marina Rantanen Modeer Dblpdafxdecc}; Sebastian Engell {Sebastian Engell Dblphdxdbhc}
+Addressing the Execution Control Problem in Mixed-Criticality Systems | Dávid Juhász {David Juhasz Dblpbfgxfhfd}; Axel Jantsch {Axel Jantsch Dblpdixfhee}
+Scenario-aware Reconfigurable Convolutional Neural Networks (SA-RCNN) Implementation on FPGA | Kun-Chih (Jimmy) Chen; Ya-Wei (Connie) Huang
+A Secure Scalable Dual-Field Multiplier for ECC | Ievgen Kabin {Ievgen Kabin Dblpbjcxfjfh}; Dan Kreiser {Dan Kreiser Dblpbcaxeaef}; Zoya Dyka {Zoya Dyka Dblpbexeghd}; Peter Langendoerfer
+Highly Integrated Low-Complexity Ultra Sound Beamformer with Dynamic Focussing | Oscal T.-C. Chen {Oscal T.-C. Chen Dblpcdbxcgfj}; Yu-Zhi Ma {Yu-Zhi Ma Dblpcgaxdfch}; Guo-Zua Wu {Guo-Zua Wu Dblpbjxeege}; Chih-Chi Chang {Chih-Chi Chang Dblpdcxbdai}
+An Efficient Signal Processing Technique for Phased Arrays in Satellite Communications | Ehsan Haj Mirza Alian {Ehsan Haj Mirza Alian Dblpjhxbadfi}; Mohsen Raeis Zadeh; Hossein Gharaei Garakani; Safieddin Safavi-Naeini {Safieddin Safavi-Naeini Dblpgaxggjg}
+Feasable Wearable System for Research, Development and Education on Stress Monitoring | Radovan Stojanovic {Radovan Stojanovic Dblphcxfjef}; Andrej Skraba {Andrej Skraba Dblpfcxedgg}; Davorin Kofjac {Davorin Kofjac Dblpiixbaeb}
+Features of the Penetrating Radiation Effect on the Electronic Components Characteristics for Aerospace Vehicles Data Processing Systems | A. Belous; M. Kutas; V. Solodukha; I. Lovshenko; V. Stempitsky
+@session Work in Progress (SEAA) | Konrad Klöckner {Konrad Klöckner Dblpecxfcbe}
+Runtime Mission Reconfiguration via Decentralized and Distributed Architectures | Gabriella Fiore {Gabriella Fiore Dblpegxbaeed}; Davide Di Ruscio {Davide Di Ruscio Dblprxdavidediruscio}; Patrizio Pelliccione {Patrizio Pelliccione Dblppxpatriziopelliccione}
+Model Transformation of Application Software Component from Classic to Adaptive AUTOSAR: An Approach to Migrate Software Components | Sangita De {Sangita De Dblpcecxeahh}; Michael Niklas {Michael Niklas Dblpcecxecaj}; Juergen Mottok; Premek Brada {Premek Brada Dblpccxgdbe}
+An In-Vehicle Contact-less Heartbeat Monitoring System Using UWB Sensor | Nao Igawa {Nao Igawa Dblpccbxagbh}; Tomoyuki Yokogawa {Tomoyuki Yokogawa Dblpdaxegha}; Yoichiro Sato {Yoichiro Sato Dblpfjxdebc}; Kazutami Arimoto {Kazutami Arimoto Dblpijxbih}; Isao Kayano {Isao Kayano Dblpccbxagec}
+Towards Mitigating Security Risks in Cyber Physical System | Maryam Zahid {Maryam Zahid Dblpcehxcdcg}; Irum Inayat {Irum Inayat Dblpbdbxgeag}; Faiza Allah Bukhsh {Faiza Allah Bukhsh Dblpcgxbacga}
+Towards Advanced Resource Constructs in Business Process Simulation | Sander Peters {Sander Peters Dblpbhcxaajf}; Remco Dijkman {Remco M. Dijkman Dblpdxremcomdijkman}; Paul Grefen
+Microservices, Continuous Architecture, and Technical Debt Interest | Valentina Lenarduzzi {Valentina Lenarduzzi Dblpbbixjjbe}; Davide Taibi {Davide Taibi Dblpgixhdcyb}

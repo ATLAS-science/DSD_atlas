@@ -18,5 +18,7 @@ jobs:
         run: python3 tools/check_atlas.py
       - name: Build the atlas again
         run: python3 tools/build_atlas.py
+      - name: The atlas of the joint Work in Progress session (wip/)
+        run: ATLAS_SUB=wip python3 tools/check_atlas.py && ATLAS_SUB=wip python3 tools/build_atlas.py
       - name: The committed atlas must be up to date
         run: git diff --exit-code
