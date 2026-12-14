@@ -1,0 +1,47 @@
+# All DSD conferences (Euromicro Conference on Digital System Design), held every year at the end of
+# August or in early September, always together with SEAA (the Euromicro Conference on Software Engineering
+# and Advanced Applications): same place, same days. DSD 1998 = 1st, DSD 2026 = 29th.
+# DSD 1998-2000 were the "Digital Systems Design" part of the general EUROMICRO Conference (their papers are in
+# volume 1 of its proceedings); from 2001 DSD has its own proceedings. Until 2005 it was called a symposium.
+#
+# n        number of the conference
+# year     year it took place
+# dates    dates of the conference
+# place    city and country (the place of the joint DSD/SEAA event; dblp prints a few of them differently:
+#          2013 "Los Alamitos" is the publisher's town, 2020 "Kranj" is where the virtual event was run from,
+#          2023 "Golem" is the resort next to Durrës where SEAA 2023 was held too)
+# web      where dates and place were read: the dblp record of the proceedings; for 2026 the call for papers
+#          and the Crossref record of the proceedings. Checked against the Euromicro list of past conferences
+#          (https://euromicro.org/cms/index.php/events-and-conferences/history).
+# program  the file in data/programs/ with its papers
+# checked  true when dates and place were read on the proceedings' record or the conference's own pages
+
+- {n: 1, year: 1998, dates: "August 25-27, 1998", place: "Västerås, Sweden", web: "https://dblp.org/db/conf/euromicro/euromicro1998.html", program: "dsd1998.txt", checked: true}
+- {n: 2, year: 1999, dates: "September 8-10, 1999", place: "Milan, Italy", web: "https://dblp.org/db/conf/euromicro/euromicro1999.html", program: "dsd1999.txt", checked: true}
+- {n: 3, year: 2000, dates: "September 5-7, 2000", place: "Maastricht, The Netherlands", web: "https://dblp.org/db/conf/euromicro/euromicro2000.html", program: "dsd2000.txt", checked: true}
+- {n: 4, year: 2001, dates: "September 4-6, 2001", place: "Warsaw, Poland", web: "https://dblp.org/db/conf/dsd/dsd2001.html", program: "dsd2001.txt", checked: true}
+- {n: 5, year: 2002, dates: "September 4-6, 2002", place: "Dortmund, Germany", web: "https://dblp.org/db/conf/dsd/dsd2002.html", program: "dsd2002.txt", checked: true}
+- {n: 6, year: 2003, dates: "September 3-5, 2003", place: "Belek-Antalya, Turkey", web: "https://dblp.org/db/conf/dsd/dsd2003.html", program: "dsd2003.txt", checked: true}
+- {n: 7, year: 2004, dates: "August 31 - September 3, 2004", place: "Rennes, France", web: "https://dblp.org/db/conf/dsd/dsd2004.html", program: "dsd2004.txt", checked: true}
+- {n: 8, year: 2005, dates: "August 30 - September 3, 2005", place: "Porto, Portugal", web: "https://dblp.org/db/conf/dsd/dsd2005.html", program: "dsd2005.txt", checked: true}
+- {n: 9, year: 2006, dates: "August 30 - September 1, 2006", place: "Cavtat/Dubrovnik, Croatia", web: "https://dblp.org/db/conf/dsd/dsd2006.html", program: "dsd2006.txt", checked: true}
+- {n: 10, year: 2007, dates: "August 28-31, 2007", place: "Lübeck, Germany", web: "https://dblp.org/db/conf/dsd/dsd2007.html", program: "dsd2007.txt", checked: true}
+- {n: 11, year: 2008, dates: "September 3-5, 2008", place: "Parma, Italy", web: "https://dblp.org/db/conf/dsd/dsd2008.html", program: "dsd2008.txt", checked: true}
+- {n: 12, year: 2009, dates: "August 27-29, 2009", place: "Patras, Greece", web: "https://dblp.org/db/conf/dsd/dsd2009.html", program: "dsd2009.txt", checked: true}
+- {n: 13, year: 2010, dates: "September 1-3, 2010", place: "Lille, France", web: "https://dblp.org/db/conf/dsd/dsd2010.html", program: "dsd2010.txt", checked: true}
+- {n: 14, year: 2011, dates: "August 30 - September 2, 2011", place: "Oulu, Finland", web: "https://dblp.org/db/conf/dsd/dsd2011.html", program: "dsd2011.txt", checked: true}
+- {n: 15, year: 2012, dates: "September 5-8, 2012", place: "Cesme, Izmir, Turkey", web: "https://dblp.org/db/conf/dsd/dsd2012.html", program: "dsd2012.txt", checked: true}
+- {n: 16, year: 2013, dates: "September 4-6, 2013", place: "Santander, Spain", web: "https://dblp.org/db/conf/dsd/dsd2013.html", program: "dsd2013.txt", checked: true}
+- {n: 17, year: 2014, dates: "August 27-29, 2014", place: "Verona, Italy", web: "https://dblp.org/db/conf/dsd/dsd2014.html", program: "dsd2014.txt", checked: true}
+- {n: 18, year: 2015, dates: "August 26-28, 2015", place: "Madeira, Portugal", web: "https://dblp.org/db/conf/dsd/dsd2015.html", program: "dsd2015.txt", checked: true}
+- {n: 19, year: 2016, dates: "August 31 - September 2, 2016", place: "Limassol, Cyprus", web: "https://dblp.org/db/conf/dsd/dsd2016.html", program: "dsd2016.txt", checked: true}
+- {n: 20, year: 2017, dates: "August 30 - September 1, 2017", place: "Vienna, Austria", web: "https://dblp.org/db/conf/dsd/dsd2017.html", program: "dsd2017.txt", checked: true}
+- {n: 21, year: 2018, dates: "August 29-31, 2018", place: "Prague, Czech Republic", web: "https://dblp.org/db/conf/dsd/dsd2018.html", program: "dsd2018.txt", checked: true}
+- {n: 22, year: 2019, dates: "August 28-30, 2019", place: "Kallithea, Chalkidiki, Greece", web: "https://dblp.org/db/conf/dsd/dsd2019.html", program: "dsd2019.txt", checked: true}
+- {n: 23, year: 2020, dates: "August 26-28, 2020", place: "virtual event (organised from Kranj, Slovenia; planned for Portorož)", web: "https://dblp.org/db/conf/dsd/dsd2020.html", program: "dsd2020.txt", checked: true}
+- {n: 24, year: 2021, dates: "September 1-3, 2021", place: "Palermo, Italy (and online)", web: "https://dblp.org/db/conf/dsd/dsd2021.html", program: "dsd2021.txt", checked: true}
+- {n: 25, year: 2022, dates: "August 31 - September 2, 2022", place: "Maspalomas, Gran Canaria, Spain", web: "https://dblp.org/db/conf/dsd/dsd2022.html", program: "dsd2022.txt", checked: true}
+- {n: 26, year: 2023, dates: "September 6-8, 2023", place: "Golem (Durrës), Albania", web: "https://dblp.org/db/conf/dsd/dsd2023.html", program: "dsd2023.txt", checked: true}
+- {n: 27, year: 2024, dates: "August 28-30, 2024", place: "Paris, France", web: "https://dblp.org/db/conf/dsd/dsd2024.html", program: "dsd2024.txt", checked: true}
+- {n: 28, year: 2025, dates: "September 10-12, 2025", place: "Salerno, Italy", web: "https://dblp.org/db/conf/dsd/dsd2025.html", program: "dsd2025.txt", checked: true}
+- {n: 29, year: 2026, dates: "September 2-4, 2026", place: "Kraków, Poland", web: "https://easychair.org/cfp/DSD2026 and the Crossref record of the proceedings (DOI 10.23919/DSDCPS00089.2026)", program: "dsd2026.txt", checked: true}

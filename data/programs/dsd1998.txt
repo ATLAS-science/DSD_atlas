@@ -1,0 +1,69 @@
+# DSD 1998
+# source: https://dblp.org/db/conf/euromicro/euromicro1998.html (volume 1 of the EUROMICRO proceedings)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-04, read 2026-12-14)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# DSD was then the Digital Systems Design part of the EUROMICRO Conference: these are the papers of volume 1 of its proceedings (pages 10001-10371).
+# GAP: no sessions or session chairs (the proceedings list the papers only), except where a chair's introduction is printed; keynotes and invited talks are marked @keynote / @invited.
+# Left out: 0 records with no authors.
+Solving Synthesis Problems with Genetic Algorithms | Lech Józwiak {Lech Józwiak Dblpahxfada}; Niek Ederveen {Niek Ederveen Dblpdaxfjhb}; Adam Postula {Adam Postula Dblphaxbidg}
+Efficient Logic Synthesis for FPGAs with Functional Decomposition Based on Information Relationship Measure | Mariusz Rawski {Mariusz Rawski Dblpijxgfea}; Tadeusz Luba {Tadeusz Luba Dblpgjxegfa}; Lech Józwiak {Lech Józwiak Dblpahxfada}; Artur Chojnacki {Artur Chojnacki Dblpiexcghj}
+An Efficient Approach to Decomposition of Multi-Output Boolean Functions with Large Sets of Bound Variables | Michael Burns {Michael Burns Dblpdaxcadb}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Lech Józwiak {Lech Józwiak Dblpahxfada}
+A Reconfiguarable Printed Character Recognition System Using a Logic Synthesis Tool | Henry Selvaraj {Henry Selvaraj Dblpehxdcgd}; Muthukumar Venkatesan {Muthukumar Venkatesan Dblpmxvenkatesanmuthukumar}
+Design Correctness of Digital Systems | Corrie Huijs {Corrie Huijs Dblpjhxgjab}
+Performing High-Level Synthesis via Program Transformations within a Theorem Prover | Christian Blumenröhr {Christian Blumenröhr Dblphbxige}; Dirk Eisenbiegler {Dirk Eisenbiegler Dblpjgxfbcf}
+Specification of Exception Handling in Grammar-Based Hardware Synthesis | Johnny Öberg {Johnny Öberg Dblpjixcfjg}; Anshul Kumar {Anshul Kumar Dblpajxfbag}; Ahmed Hemani {Ahmed Hemani Dblpecxfbdc}
+Rule Base Driven Conversion of an Object Oriented Design Data Structure into Standard Hardware Description Languages | A. C. Verschueren {A. C. Verschueren Dblpdjxdigi}
+Verification of Embedded Real-Time Systems Using Hardware/Software Cosimulation | Mohammed El Shobaki {Mohammed El Shobaki Dblpdixfec}
+Efficient Combinational Loops Handling for Cycle Precise Simulation of System on a Chip | Denis Hommais {Denis Hommais Dblpbaxcige}; Frédéric Pétrot {Frédéric Pétrot Dblpebxbaah}
+Grammar Based Modelling and Synthesis of Device Drivers and Bus Interfaces | Mattias O'Nils {Mattias O'Nils Dblpfgxgbbd}; Johnny Öberg {Johnny Öberg Dblpjixcfjg}; Axel Jantsch {Axel Jantsch Dblpdixfhee}
+Optimal System-Level Synthesis of Digital Systems for Real-Time Applications | Armin Bender {Armin Bender Dblpbaxhd}
+A Uni.ed Component Modeling Approach for Performance Estimation in Hardware/Software Codesign | Jesper Grode {Jesper Grode Dblpbbxfcgb}; Jan Madsen {Jan Madsen Dblpmxjanmadsen}
+A FPGA Implementation of a Video Rate Multi-Target Tracking System | Joan Aranda {Joan Aranda Dblpdbxdaj}; Joan Climent {Joan Climent Dblpcbxeffb}; Antoni Grau {Antoni Grau Dblpfgxbbei}
+An Approach to High-Level Synthesis Using Constraint Logic Programming | Krzysztof Kuchcinski {Krzysztof Kuchcinski Dblphixbcid}
+Operation Binding and Scheduling for Low Power Using Constraint Logic Programming | Flavius Gruian {Flavius Gruian Dblpgdxgfhh}; Krzysztof Kuchcinski {Krzysztof Kuchcinski Dblphixbcid}
+Exploiting the Use of VHDL Specifications in the AGENDA High-Level Synthesis Environment | George Economakos {George Economakos Dblpfhxfajg}; George K. Papakonstantinou {George K. Papakonstantinou Dblpiixcagj}
+Register Allocation with Simultaneous BIST Intrusio | Katzalin Olcoz {Katzalin Olcoz Dblpaixegch}; Francisco Tirado {Francisco Tirado Dblpaaxdgaa}
+An Improved Register-Transfer Level Functional Partitioning Approach for Testability | Laurence Tianruo Yang {Laurence Tianruo Yang Dblpyxlaurencetianruoyang}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+Automated Synthesis of Interleaved Memory Systems for Custom Computing Machine | Adam Postula {Adam Postula Dblphaxbidg}; Song Chen {Song Chen Dblpaexecjb}; Lech Józwiak {Lech Józwiak Dblpahxfada}; David Abramson {David Abramson Dblpajxgcad}
+Image Convolution on FPGAs: The Implementation of a Multi-FPGA FIFO Structure | Arrigo Benedetti {Arrigo Benedetti Dblphgxghdd}; Andrea Prati {Andrea Prati Dblppxandreaprati}; Nello Scarabottolo {Nello Scarabottolo Dblpfdxgdcj}
+Pipeline Architecture of Specialized Reconfigurable Processors in FPGA Structures for Real-Time Image Pre-Processing | Kazimierz Wiatr {Kazimierz Wiatr Dblpbexbjea}
+Arithmetic Image Coding/Decoding Architecture Based on a Cache Memory | Roberto R. Osorio {Roberto R. Osorio Dblpgaxgdej}; Montserrat Bóo {Montserrat Bóo Dblphjxdjdh}; Javier D. Bruguera {Javier D. Bruguera Dblpijxiag}
+Hardware Architecture Modelling Using an Object-Oriented Method | Frédéric Mallet {Frédéric Mallet Dblpjjxefhg}; Fernand Boéri {Fernand Boéri Dblpabxbfgc}; Jean-François Duboc {Jean-François Duboc Dblpbbxdbah}
+System Level Modelling for Hardware/Software Systems | Jeroen Voeten {Jeroen Voeten Dblphfxfijb}; P. H. A. van der Putten {P. H. A. van der Putten Dblpbdxceih}; Marc Geilen {Marc Geilen Dblpigxcecb}; M. P. J. Stevens {M. P. J. Stevens Dblpjjxgbie}
+Hardware-Softw are Run-Time Systems and Robotics: A Case Study Vincent John Mooney III | Diego C. Ruspini {Diego C. Ruspini Dblpjjxiha}; Oussama Khatib {Oussama Khatib Dblphhxibb}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+Process Scheduling for Performance Estimation and Synthesis of Hardware/Software Systems | Petru Eles {Petru Eles Dblpexpetrueles}; Krzysztof Kuchcinski {Krzysztof Kuchcinski Dblphixbcid}; Zebo Peng {Zebo Peng Dblppxzebopeng}; Alexa Doboli {Alexa Doboli Dblpdxalexdoboli}; Paul Pop {Paul Pop Dblpdcxcbaf}
+Minimization of Algorithmic State Machines | Samary Baranov {Samary Baranov Dblpfixbjff}
+How Faults can be Simulated in Self-Testable VLSI Digital Circuits | Dariusz Bojanowicz {Dariusz Bojanowicz Dblpggxejia}
+Experimental Evaluation of Pseudorandom Test Effectiveness | Janusz Sosnowski {Janusz Sosnowski Dblpaixccea}
+Entropy-Based Design of Low Power FSMs | Lilia Kashirova {Lilia Kashirova Dblpagxdfdj}; Olga Tveretina {Olga Tveretina Dblpbjxggjg}
+RSR: A New Rectilinear Steiner Minimum Tree Approximation for FPGA Placement and Global Routing | Juan de Vicente {Juan de Vicente Dblpdhxcfih}; Juan Lanchares {Juan Lanchares Dblpejxeebc}; Román Hermida {Román Hermida Dblpbhxddba}
+Modified Approach to Automata State Encoding for LUT FPGA Implementation | Igor Lemberski {Igor Lemberski Dblpaixgfab}
+Design of Virtual Digital Controllers Based on Dynamically Reconfigurable FPGAs | Valery Sklyarov {Valery Sklyarov Dblpggxdbib}; Nuno Lau {Nuno Lau Dblpfhxfbjj}; Ricardo Sal Monteiro {Ricardo Sal Monteiro Dblpiaxgedd}; Andreia Melo {Andreia Melo Dblpbaxdcfd}; Arnaldo S. R. Oliveira {Arnaldo S. R. Oliveira Dblpeixbbcfg}; Konstantin Kondratjuk {Konstantin Kondratjuk Dblphcxfbah}
+The Impact of Area Optimization for the Power Consumption of Controllers | H.-Ch. Dahmen {H.-Ch. Dahmen Dblpaexbbe}; Uwe Gläser {Uwe Glaser Dblpbjxchgb}
+Extending a Monoprocessor Real-Time System in a Multiprocessing Environment, DSP-Based | Sebastiano Aiello {Sebastiano Aiello Dblpcfxbhec}; Antonio Anzalone {Antonio Anzalone Dblpfaxdedc}; Massimo Bartolucci {M. Bartolucci Dblpccxcgef}; Giuseppe Cardella {Giuseppe Cardella Dblpfjxjhc}; Salvatore Cavallaro {Salvatore Cavallaro Dblpjaxbbja}; Enrico De Filippo {Enrico De Filippo Dblpagxcach}; Stefano Feminò {Stefano Feminò Dblpjexchfh}; C. Garusi {C. Garusi Dblpgbxeefb}; Mario Geraci {Mario Geraci Dblpeaxgfdg}; Francesco Giustolisi {Francesco Giustolisi Dblphaxfchc}; Paolo Guazzoni {Paolo Guazzoni Dblpfbxgbdi}; Carmelo Marcello Iacono-Manno {Carmelo Marcello Iacono-Manno Dblpfixijde}; Gaetano Lanzalone {Gaetano Lanzalone Dblpeaxccfe}; Gaetano Lanzanò {Gaetano Lanzanò Dblpebxeefg}; Salvatore Lo Nigro {Salvatore Lo Nigro Dblpdcxdjbg}; Giorgio Manfredi {Giorgio Manfredi Dblpiexhdeh}; Angelo Pagano {Angelo Pagano Dblpjexjcd}; Massimo Papa {Massimo Papa Dblpdjxdefd}; Sara Pirrone {Sara Pirrone Dblphfxbjfi}; Giuseppe Politi {Giuseppe Politi Dblpgjxffcg}; Francesco Porto {Francesco Porto Dblpffxdig}; Francesca Rizzo {Francesca Rizzo Dblpfjxebdhyb}; Salvatore Sambataro {Salvatore Sambataro Dblpjcxdgcg}; G. Savino {G. Savino Dblpifxfeb}; Leda Sperduto {Leda Sperduto Dblpfbxdbhh}; Concetta Sutera {Concetta Sutera Dblpehxdifd}; Luisa Zetta {Luisa Zetta Dblpbcxgfid}
+A Useful Micropipeline Architecture to Implement DSP Algorithms | Oliver Chiu-sing Choy {Oliver Chiu-sing Choy Dblpcxoliverchiusingchoy}; Tin-Chak Johnson Pang {Tin-Chak Johnson Pang Dblpejxbagcb}; Juraj Povazanec {Juraj Povazanec Dblpaixief}; Cheong-Fat Chan {Cheong-Fat Chan Dblphaxfbgb}
+Control System for a Low Energy Particle Detector | Sebastián Sánchez {Sebastián Sánchez Dblpdjxhgeg}; Daniel Meziat {Daniel Meziat Dblpcixcaj}; Melquiades Carbajo {Melquiades Carbajo Dblpdaxedgc}; Julio L. Medina {Julio L. Medina Dblpjfxdfb}; Enrique Bronchalo {Enrique Bronchalo Dblpbiixagbc}; Javier Rodríguez-Pacheco {Javier Rodríguez-Pacheco Dblpcidxgagg}; Luis del Peral {Luis del Peral Dblpbbjxeegh}
+DELFT-JAVA Link Translation Buffer | C. John Glossner {C. John Glossner Dblpgxcjohnglossner}; Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}
+Verification of Real Time Controllers Against Timing Diagram Specifications Using Constraint Logic Programming | Eduard Cerny {Eduard Cerny Dblpeexgde}; Fen Jin {Fen Jin Dblpiaxhih}
+Rate Assignment for Embedded Reactive Real-Time Systems | Youngsoo Shin {Youngsoo Shin Dblpibxhfa}; Kiyoung Choi {Kiyoung Choi Dblpfdxcefj}
+Hardware to Software Migration with Real-Time Thread Integration | Alexander G. Dean {Alexander G. Dean Dblpjbxdegj}; John Paul Shen {John Paul Shen Dblpjjxbehh}
+Design of Self-Synchronized Component FSMs for Self-Timed Systems | Loc Bao Nguen {Loc Bao Nguen Dblpgfxdffj}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Lech Józwiak {Lech Józwiak Dblpahxfada}
+Multi-Criterial State Assignment for Low Power FSM Design | Manfred Koegst {Manfred Koegst Dblpbhxfgff}; Günter Franke {Günter Franke Dblpejxdbhi}; Steffen Rülke {Steffen Rülke Dblpgcxcfdf}; Klaus Feske {Klaus Feske Dblpbhxffbg}
+A New Approach to And/Or/Exor Factorization for Regular Array | Ning Song {Ning Song Dblpjjxfihf}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+On the Design Complexity of the Issue Logic of Superscalar Machines | Sorin Cotofana {Sorin Cotofana Dblpcxsorincotofana}; Stamatis Vassiliadis {Stamatis Vassiliadis Dblpvxsvassiliadis}
+Data Dependence Speculation Using Data Address Prediction and its Enhancement with Instruction Reissue | Toshinori Sato {Toshinori Sato Dblphbxbaiyb}
+The Latency Hiding Effectiveness of Decoupled Access/Execute Processors | Joan-Manuel Parcerisa {Joan-Manuel Parcerisa Dblpgixgffa}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
+Revolver: A High-Performance MIMD Architecture for Collision Free Computing | Johnny Öberg {Johnny Öberg Dblpjixcfjg}; Peeter Ellervee {Peeter Ellervee Dblpaexecfh}
+A Grouping Partitioning Technique with Automatic Criterion Selection for the Codesign Proces | Juan Antonio Maestro {Juan Antonio Maestro Dblphhxbge}; Daniel Mozos {Daniel Mozos Dblpghxdjji}; Julio Septién {Julio Septién Dblpeixgega}
+Hierarchical Conditional Dependency Graphs for Conditional Resource Sharing | Apostolos A. Kountouris {Apostolos A. Kountouris Dblpdfxejhj}; Christophe Wolinski {Christophe Wolinski Dblpjfxbfje}
+Formal Extraction of Memorizing Elements for Sequential VHDL Synthesis | Ludovic Jacomme {Ludovic Jacomme Dblpgdxcbde}; Frédéric Pétrot {Frédéric Pétrot Dblpebxbaah}; Rajesh K. Bawa {Rajesh K. Bawa Dblpchxjgf}
+Data Speculative Multithreaded Architecture | Pedro Marcuello {Pedro Marcuello Dblpifxbceh}; Antonio González {Antonio González Dblpgxantoniogonzalezb}
+The Impact of a Realistic Cache Structure on a Statically Scheduled Architecture | Daniel Tate {Daniel Tate Dblpjexcfdc}; Gordon B. Steven {Gordon B. Steven Dblphexcfeh}; Paul A. Findlay {Paul A. Findlay Dblpfgxcfdi}
+How to Half the Latency of IEEE Compliant Floating-Point Multiplication | Peter-Michael Seidel {Peter-Michael Seidel Dblpsxpmseidel}
+Impact of Reducing Miss Write Latencies in Multiprocessors with Two Level Cache | Julio Sahuquillo {Julio Sahuquillo Dblpfjxggej}; Ana Pont {Ana Pont Dblpibxibb}
+Efficient High-Speed CMOS Design by Layout Based Schematic Method | Fenghao Mu {Fenghao Mu Dblpgaxbbab}; Christer Svensson {Christer Svensson Dblpsxchristersvensson}
+A Miniature Serial-Data SIMD Architecture | Per Larsson-Edefors {Per Larsson-Edefors Dblpiaxdhbc}
+Cache Probabilistic Modeling for Basic Sparse Algebra Kernels Involving Matrices with a Non Uniform Distribution | Ramon Doallo {Ramon Doallo Dblpaexfcga}; Basilio B. Fraguela {Basilio B. Fraguela Dblpfxbbfraguela}; Emilio L. Zapata {Emilio L. Zapata Dblpzxemiliolzapata}
+Estimation and Consideration of Interconnection Delays during High-Level Synthesis | Jonas Hallberg {Jonas Hallberg Dblpifxccib}; Zebo Peng {Zebo Peng Dblppxzebopeng}
+Design of Control Dominated Hardware Based on Formal Methods | Werner Grass {Werner Grass Dblpjbxddgh}; Stefan Lenk {Stefan Lenk Dblpdexgebeyb}; Christine Sontheim {Christine Sontheim Dblpiaxedjh}
+A Method for Mapping DSP Algorithms into Application Specific Structures | Anatoli Sergyienko {Anatoli Sergyienko Dblpbdxicjh}; Juri Kanevski {Juri Kanevski Dblpjexfgjj}; Oleg Maslennikov {Oleg Maslennikov Dblpmxolegmaslennikov}; Roman Wyrzykowski {Roman Wyrzykowski Dblphcxbibc}
