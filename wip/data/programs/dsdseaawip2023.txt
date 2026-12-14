@@ -1,0 +1,15 @@
+# DSD/SEAA 2023 Work in Progress (WiP) session
+# source: WiPiEC Journal Vol. 9 No. 1 (2023), https://wipiec.digitalheritage.me/index.php/wipiecjournal/issue/view/14 (read 2026-12-14)
+# September 6-8, 2023, Durrës, Albania. Since 2023 the WiP papers of DSD and SEAA are published together in the WiPiEC Journal (Works in Progress in Embedded Computing), not in IEEE Xplore and not in dblp.
+# The programme (WiP_and_others_Final_01_09.01_2.pdf on dsd-seaa2023.com, web.archive.org copy) had an oral WiP session (chair Genci Capi) and a poster WiP session (chair Zenepe Satka); both chairs are listed for the whole session here.
+# NOTE: the journal prints "Aman Hirohisa" (family name first); written here as Hirohisa Aman, as in the programme.
+@session Work in Progress (WiP) | Genci Capi {Genci Capi Dblpcxgencicapi}; Zenepe Satka {Zenepe Satka Dblpdcbxedef}
+Development of an Intelligent Compact Crawler Robot for House Foundation Inspection | Keiichiro Masuda {Keiichiro Masuda Dblpdfhxeafb}; Goragod Pongthanisorn {Goragod Pongthanisorn Dblpdcdxciad}; Genci Capi {Genci Capi Dblpcxgencicapi}
+A Simple Embedded System for Solar Tracking | Danko Milić {Danko Milic Dblpdfhxeejf}; Radovan Stojanović {Radovan Stojanovic Dblphcxfjef}
+Recycling of Circuit Boards by Robot Manipulator Using Stereo Vision and Deep Learning | Yuho Takahashi {Yuho Takahashi Dblpdfhxeehe}; Goragod Pongthanisorn {Goragod Pongthanisorn Dblpdcdxciad}; Genci Capi {Genci Capi Dblpcxgencicapi}
+Towards Modelling 5G Communication in Software Architectures of Vehicular CPS | Zenepe Satka {Zenepe Satka Dblpdcbxedef}; Saad Mubeen {Saad Mubeen Dblpiaxicdj}; Mohammad Ashjaei {Mohammad Ashjaei Dblpbdfxajig}; John Lundbäck {John Lundbäck Dblphdxdjed}
+A Brief of Distributed Data Processing | Clemente Izurieta {Clemente Izurieta Dblpcgxdhib}; Nate Woods {Nate Woods Dblpcchxfajj}; Ann Marie Reinhold {Ann Marie Reinhold Dblpcdgxjifg}
+How Can Simulation-based Safety Testing Help Understand the Real-World Safety of Autonomous Driving Systems? | Fauzia Khan {Fauzia Khan Dblpchgxhcig}; Laima Dalbina {Laima Dalbina Dblpdfhxebgb}; Hina Anwar {Hina Anwar Dblpcahxbfej}; Dietmar Pfahl {Dietmar Pfahl Dblppxdietmarpfahl}
+Applying Software Quality in Use Standards to Improve Scientific Software Selection | Yvette D. Hastings {Yvette D. Hastings Dblpdfhxedaa}; Ann Marie Reinhold {Ann Marie Reinhold Dblpcdgxjifg}
+An Evaluation of Word Embeddings on Vulnerability Prediction with Software Metrics | Sousuke Amasaki {Sousuke Amasaki Dblpihxejfe}; Tomoyuki Yokogawa {Tomoyuki Yokogawa Dblpdaxegha}; Hirohisa Aman {Hirohisa Aman Dblpcbxfjdj}
+An Experimental Platform for Fall Detection Using Beacon, Node MCU and MATLAB | Jovan Djurkovic {Jovan Durkovic Dblpcjgxdcac}; Radovan Stojanović {Radovan Stojanovic Dblphcxfjef}; Betim Cico {Betim Cico Dblpddxhgfc}

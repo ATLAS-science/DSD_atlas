@@ -1,0 +1,23 @@
+# DSD/SEAA 2016 Work in Progress (WiP) sessions
+# source: http://dsd-seaa2016.cs.ucy.ac.cy/files/EUROMICRO_2016 Programme (Full)_v2.pdf (web.archive.org copy, read 2026-12-14)
+# August 31 - September 2, 2016, Limassol, Cyprus. One WiP session in each programme, both on September 2; WiP papers are in a separate "Work in Progress" proceedings volume (not in IEEE Xplore, not in dblp).
+@session SEAA Work in Progress session | Konrad Kloeckner
+Using the Agile Adoption Framework to Assess Agility and Guide Improvements | Lucas Gren {Lucas Gren Dblpbgfxbcef}
+A Preliminary Survey on Evaluation Procedures in Cross-Company Defect Prediction Studies | Sousuke Amasaki {Sousuke Amasaki Dblpihxejfe}; Yuto Miyake {Yuto Miyake Dblpcehxhbeh}
+Reference Architecture for Self-Adaptive Microservice Systems | Krasimir Baylov {Krasimir Baylov Dblpbfdxbeag}; Aleksandar Dimov {Aleksandar Dimov Dblpadxgbdf}
+Exploring Problem Repositories in Software Projects | Janusz Sosnowski {Janusz Sosnowski Dblpaixccea}; Pawel Janczarek {Pawel Janczarek Dblpbfhxchga}; Bartosz Dobrzynski {Bartosz Dobrzynski Dblpbibxgbcf}
+Embedded System in Software Products | Farshad Saeidi; Farzad Sanati {Farzad Sanati Dblpgexbegh}
+Identification of Reliability Bottlenecks in Smart Cities | Stanislav Chren {Stanislav Chren Dblpbehxgfeg}; Barbora Buhnova {Barbora Buhnova Dblpddxhjej}; Bruno Rossi {Bruno Rossi Dblpdexfjie}
+Towards Automated A/B/n Testing in Families of Smart Systems | Jan Bosch {Jan Bosch Dblpgaxgief}; Helena Holmström Olsson {Helena Holmström Olsson Dblphbxbaai}
+Encapsulated Software Build Environments on the example of a Self-Driving Heavy Vehicle | Christian Berger {Christian Berger Dblpjixejjgyb}; Ola Benderus
+Towards Design-Space Exploration of Component Chains in Vehicle Software | Alessio Bucaioni {Alessio Bucaioni Dblpbedxeaceyb}; Antonio Cichetti {Antonio Cichetti Dblpbiexfeif}; Federico Ciccozzi {Federico Ciccozzi Dblpdgxbaaci}; Saad Mubeen {Saad Mubeen Dblpiaxicdj}; Alfonso Pierantonio {Alfonso Pierantonio Dblppxalfonsopierantonio}; Mikael Sjödin {Mikael Sjödin Dblpdhxgdab}
+SpARTA – State-Aware Fault Tree Analysis | Kai Höfig {Kai Höfig Dblpafxihid}; Marc Zeller {Marc Zeller Dblpdfxhbci}
+@session DSD Work in Progress session | Erwin Grosspietsch
+NLM-Based Authorization Framework for Improved User Content | Soeren Aagaard Mikkelsen; Rune Hylsberg Jacobsen {Rune Hylsberg Jacobsen Dblphexbagbh}
+On the Influence of Hardware Technologies on the Vulnerability of Protected ECC Implementations | Ievgen Kabin {Ievgen Kabin Dblpbjcxfjfh}; Estuardo Alpirez Bock {Estuardo Alpirez Bock Dblpbihxahcj}; Christian Wittke {Christian Wittke Dblpbegxhjci}; Dan Kreiser {Dan Kreiser Dblpbcaxeaef}; Zoya Dyka {Zoya Dyka Dblpbexeghd}; Peter Langendoerfer
+Developing a Framework Dedicated to Wireless Protocol Property Validation during Simulation | Calypso Barnes {Calypso Barnes Dblpbhaxafae}; Jean-Marie Cottin {Jean-Marie Cottin Dblpjaxgdbj}; Francois Verdier {François Verdier Dblpfbxfhac}; Alain Pegatoquet {Alain Pegatoquet Dblphcxbiig}; Daniel Gaffé {Daniel Gaffé Dblpgixeaie}
+Energy Efficient Security Module Configurations for Sensor Nodes | Carlos Andrés Lara-Nino {Carlos Andres Lara-Nino Dblpbfjxcgih}; Arturo Díaz-Pérez {Arturo Díaz-Pérez Dblphfxhgeg}; Miguel Morales-Sandoval {Miguel Morales-Sandoval Dblpdfxhic}
+Comparison of FPNNs Approximation Capabilities | Martin Krcma {Martin Krcma Dblpcaaxched}; Zdenek Kotasek {Zdenek Kotásek Dblpfexejgi}; Jakub Lojda {Jakub Lojda Dblpbiixfdfh}; Jan Kastil {Jan Kastil Dblpcjxhgeg}
+Towards a Template Based CPU-FPGA Acceleration Framework for Irregular Parallel Applications | Alexandru Amaricai {Alexandru Amaricai Dblpjcxffda}
+Proactive Network-on-Chip Path Setup for Message Passing Programs | Mohammad Azimi {Mohammad Azimi Dblpdejxjcia}; Mehdi Modarressi {Mehdi Modarressi Dblpicxfcei}
+A Dominator-Based Partitioning for Efficient Scheduling in Time-Triggered NoCs | Christian Schöler; René Krenz-Baath {Rene Krenz-Baath Dblpdixdabi}; Roman Obermaisser {Roman Obermaisser Dblpgexbbac}

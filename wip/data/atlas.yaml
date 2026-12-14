@@ -1,0 +1,27 @@
+# Settings of the atlas of the DSD/SEAA Work in Progress session. The session belongs to BOTH Euromicro
+# conferences held together, DSD and SEAA, so it has no repository of its own: it lives in the folder wip/
+# of the DSD atlas, and its page is docs/wip/ (build: ATLAS_SUB=wip).
+# The tools and the web page are the same in every conference atlas; see CONFERENCE-ATLAS.md.
+id: dsdseaawip                 # short id, lower case; ids of papers start with it ("dsdseaawip2024:003")
+short: DSD/SEAA WiP
+name: Work in Progress Session of the Euromicro DSD and SEAA Conferences
+edition_word: session
+repo: https://github.com/ZeboZebo702/DSD_atlas
+site: https://zebozebo702.github.io/DSD_atlas/wip/
+intro: >-
+  Every circle is a person who presented work at the Work in Progress (WiP) session of DSD and SEAA, the
+  two Euromicro conferences held together every year: DSD on the design of digital hardware and embedded
+  systems, SEAA on software engineering. The WiP session is a special session of both conferences for
+  research that has not reached its final results yet (often Ph.D. and M.Sc. projects): short talks or
+  posters, published in a separate WiP proceedings volume, since 2023 in the WiPiEC Journal.
+  A line joins two people who wrote a WiP paper together; a thicker line means more joint papers.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: only the years whose programme or WiP proceedings could be found are here (2012,
+  2015-2018, 2020, 2023-2026). The WiP sessions of the other years are still being looked for, and some
+  session chairs are missing.
+talks_note: >-
+  Session chairs are shown with a label and counted apart from the papers; turn them off with the box
+  “talks, panels and session chairs”.

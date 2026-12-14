@@ -1,0 +1,19 @@
+# DSD/SEAA 2012 Work in Progress / Ph.D. Symposium (two sessions)
+# source: program of DSD 2012, http://www.univ-valenciennes.fr/congres/dsd2012/program-dsd2012.pdf (web.archive.org copy, read 2026-12-14)
+# September 5-8, 2012, Çeşme, İzmir, Turkey. WiP papers are in a separate "Work in Progress" proceedings volume (not in IEEE Xplore, not in dblp).
+# NOTE: the programme prints "Abdel Rahman, Alkhavaja" with a comma: read as one person, Abdel Rahman Alkhavaja.
+@session WiP/Ph.D. - 1: Work in Progress / Ph.D. Symposium | Radu Calinescu {Radu Calinescu Dblpbfxcbje}; K. Kloeckner; K.E. Grosspietsch {Karl-Erwin Großpietsch Dblpibxgjid}
+Cost-Efficient Resource Allocation for Multi-tier Web Applications in a Cloud Environment | Adnan Ashraf {Adnan Ashraf Dblpbfxeeja}
+Goal-Business Process Integration through Choreography within Enterprise Architecture | Cahit Gungor {Cahit Güngör Dblpbfbxceef}
+Measuring Software Engineer Motivation in Globally Distributed Projects | Liva Šteinberga {Liva Steinberga Dblpahxbaedj}
+QoS-enabled Middleware for Smart Grids | Abdel Rahman Alkhavaja; Luis Lino Ferreira {Luis Lino Ferreira Dblpjfxffha}; Michele Albano; Ricardo Garibay
+A Proposal for Multidisciplinary Software for People with Autism | Eraldo Guerra; Felipe Furtado {Felipe Furtado Dblpbjbxbbbb}
+@session WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium | Radu Calinescu {Radu Calinescu Dblpbfxcbje}; K. Kloeckner; K.E. Grosspietsch {Karl-Erwin Großpietsch Dblpibxgjid}
+Error-Resilient BDDs: A Preliminary Study | Lorenzo Lago {Lorenzo Lago Dblpbdbxjgfd}; Anna Bernasconi {Anna Bernasconi Dblpcfxjcj}; Valentina Ciriani {Valentina Ciriani Dblpcxvalentinaciriani}
+A Haskell-Based Programming Paradigm for Coarse-Grained Reconfigurable Arrays | Anja Niedermeier {Anja Niedermeier Dblpfbxibba}; Jan Kuper {Jan Kuper Dblpdcxcgch}; Gerard Smit {Gerard J. M. Smit Dblpsxgerardjmsmit}
+High Breakdown Voltage and Switching Speed IGBT Design | A. Belous; I. Lovshenko; V. Nelayev; A. Turtsevich; I. Shelibak
+Design Methodology for Implementing Multiplexer Based Ternary Logic Circuits Using Carbon Nanotube Field Effekt Transistor (CNFET) | Chetan Vudadha; P. Sai Phaneendra {P. Sai Phaneendra Dblpgcxjjhi}; V. Sreehari; M.B. Srinivas {M. B. Srinivas Dblpdixfdcg}
+Algorithmic vs Architectural Optimizations in a C-Based PLC to FPGA Translation Environment | Christoforos Economakos; George Economakos {George Economakos Dblpfhxfajg}
+Visual Exploration of Changing FPGA Architectures in the VTR Project | Konstantin Nasartschuk {Konstantin Nasartschuk Dblpbcdxcfdg}; Kenneth B. Kent {Kenneth B. Kent Dblpkxkennethbkent}; Rainer Herpers {Rainer Herpers Dblphxrainerherpers}
+Design Synchronization after Partial Dynamic Reconfiguration of Fault Tolerant System | Lukas Miculka {Lukas Miculka Dblpbbfxibbh}; Zdenek Kotasek {Zdenek Kotásek Dblpfexejgi}
+Analysis Approach for Safefy Critical Hardware using Neural Networks | M. Schmedes; A. Th. Schwarzbacher {A. Th. Schwarzbacher Dblpegxgdij}; B. Hoppe {Bernhard Hoppe Dblpibxcggf}

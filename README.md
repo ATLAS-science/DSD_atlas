@@ -50,10 +50,26 @@ and the circle links to the person's dblp page. If dblp is wrong (one person spl
 people joined), the fix is a line in [`data/people.yaml`](data/people.yaml). Even better, tell dblp,
 so that every user of dblp gets the fix.
 
+## The Work in Progress session of DSD and SEAA
+
+DSD and SEAA have one **Work in Progress (WiP) session** together: a special session of both conferences
+for research that has not reached its final results yet (often Ph.D. and M.Sc. projects), with short talks
+or posters. Its papers are not in the IEEE proceedings and not in dblp: they are published in a separate WiP
+proceedings volume, since 2023 in the WiPiEC Journal (https://wipiec.digitalheritage.me/). Until 2018 the
+session ran as two parts, one in the programme of each conference; from 2020 it is one session for both.
+
+The WiP session has an atlas of its own: **https://zebozebo702.github.io/DSD_atlas/wip/** (data in
+[`wip/data/`](wip/data/), page in [`docs/wip/`](docs/wip/)). Its papers come from the programmes of the
+conferences (2012, 2015-2018, 2020; web.archive.org copies where the sites are gone) and from the WiPiEC
+Journal (2023-2026). A WiP author is joined to a dblp person when exactly one DSD/SEAA author of the years
+around it has the same name, or exactly one dblp person has the same full name; the others are shown by name.
+In the combined atlas of all conferences the WiP galaxy lies between the DSD and the SEAA galaxies
+(`host: dsd seaa` in [`wip/data/workshops.yaml`](wip/data/workshops.yaml)).
+
 ## Not in yet
 
 - Sessions and session chairs (the proceedings list the papers only).
-- The events DSD and SEAA hold together: the joint work-in-progress session and the workshops held with them.
+- The WiP sessions of the years not found yet (see above), and the workshops held with DSD and SEAA.
 - Affiliations.
 
 ## One of several conference atlases
@@ -71,6 +87,7 @@ across conferences.
 | `data/atlas.yaml` | settings of this atlas: name, links, texts of the page |
 | `data/programs/dsd<year>.txt` | the papers of one conference ([format](data/programs/README.md)) |
 | `data/workshops.yaml` | number, year, dates and place of every DSD |
+| `wip/data/` | the same files for the joint Work in Progress session of DSD and SEAA (page `docs/wip/`) |
 | `data/people.yaml` | fixes to dblp, and the dblp id of every person |
 | `data/authors.csv` | one line per person: name, papers, co-authors, group |
 | `data/papers.csv` | one line per paper |
@@ -87,6 +104,7 @@ python3 tools/import_dblp.py dblp-dsd-seaa.tsv extra-dsd.tsv extra-seaa.tsv 1998
 python3 tools/check_atlas.py           # are the data files correct?
 python3 tools/build_atlas.py           # build docs/atlas.js, docs/exchange.json, data/*.csv, data/stats.json
 python3 tools/build_atlas.py --layout  # the same, with new positions for everyone
+ATLAS_SUB=wip python3 tools/check_atlas.py && ATLAS_SUB=wip python3 tools/build_atlas.py   # the WiP atlas
 ```
 
 The page uses [vis-network](https://visjs.github.io/vis-network/) for the drawing.

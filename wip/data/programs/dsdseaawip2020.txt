@@ -1,0 +1,9 @@
+# DSD/SEAA 2020 Work in Progress (WiP) session
+# source: https://dsd-seaa2020.um.si/program_files/sheet001.htm (conference programme; web.archive.org copy, read 2026-12-14)
+# August 26-28, 2020, virtual event organised from Kranj, Slovenia. One joint WiP session (room Track2DSD), August 28; WiP papers are in a separate "Work in Progress" proceedings volume (not in IEEE Xplore, not in dblp).
+@session WiP | Karl-Erwin Großpietsch {Karl-Erwin Großpietsch Dblpibxgjid}; Konrad Kloeckner
+The Evolution of the DEEP Model to Enable Product Road Mapping in Dynamic Market Environments | Stefan Trieflinger {Stefan Trieflinger Dblpcdhxfjac}; Jürgen Münch {Jürgen Münch Dblpgcxdcga}; Dominic Lang {Dominic Lang Dblpcdhxfjja}
+Professional Capacity Building in Intelligent Transportation Systems | Lasanthi Gamage {Lasanthi Gamage Dblpeaexaieh}
+Practical Use of Windows Data Collector Process and Testing Analysis | Daniel Elambo Atonge {Daniel Elambo Atonge Dblpcfixaehh}; Shokhista Ergasheva {Shokhista Ergasheva Dblpcfixagdc}; Artem Kruglov; Giancarlo Succi {Giancarlo Succi Dblpbhxfgdb}
+An Empirical Analysis of Success Factors in the Adoption of the Scaled Agile Framework – First Outcomes from an Empirical Study | Dilshat Salikhov {Dilshat Salikhov Dblpbiixfjda}; Giancarlo Succi {Giancarlo Succi Dblpbhxfgdb}; Alexander Tormasov {Alexander Tormasov Dblpcbcxaefa}
+Toward Understanding the Conditions that Promote Higher Attention in Software Developments – A First step on Music and Standups | Rozaliya Amirova {Rozaliya Amirova Dblpcfaxbijg}; Sergey Masyagin {Sergey Masyagin Dblpcddxigjc}; Anastasia Reprintseva {Anastasia Reprintseva Dblpcfixbaba}; Giancarlo Succi {Giancarlo Succi Dblpbhxfgdb}; Herman Tarasau {Herman Tarasau Dblpcfaxbjff}
