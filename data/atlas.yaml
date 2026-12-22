@@ -4,8 +4,8 @@ id: dsd                        # short id, lower case; ids of papers start with 
 short: DSD
 name: Euromicro Conference on Digital System Design
 edition_word: conference       # "workshop" or "symposium" or "conference"
-repo: https://github.com/ZeboZebo702/DSD_atlas
-site: https://zebozebo702.github.io/DSD_atlas/
+repo: https://github.com/ATLAS-science/DSD_atlas
+site: https://atlas-science.github.io/DSD_atlas/
 intro: >-
   Every circle is a person who wrote at least one paper at DSD (the Euromicro Conference on Digital
   System Design), a European conference on the design of digital hardware and embedded systems, held every
@@ -22,7 +22,7 @@ gaps: >-
   DSD 1998-2000 were the digital design part of the general EUROMICRO Conference: their
   papers are those of volume 1 of its proceedings. DSD 2026 comes from the Crossref and OpenAlex records of its
   proceedings (it is not in dblp yet). The joint Work in Progress session of DSD and SEAA has an atlas of
-  its own: https://zebozebo702.github.io/DSD_atlas/wip/
+  its own: https://atlas-science.github.io/DSD_atlas/wip/
 talks_note: >-
   The keynotes and invited talks printed in the proceedings are shown with a label and counted apart from
   the papers; turn them off with the box “talks, panels and session chairs”. Session chairs will come later.

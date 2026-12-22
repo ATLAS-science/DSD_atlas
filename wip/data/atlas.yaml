@@ -6,8 +6,8 @@ id: dsdseaawip                 # short id, lower case; ids of papers start with 
 short: DSD/SEAA WiP
 name: Work in Progress Session of the Euromicro DSD and SEAA Conferences
 edition_word: session
-repo: https://github.com/ZeboZebo702/DSD_atlas
-site: https://zebozebo702.github.io/DSD_atlas/wip/
+repo: https://github.com/ATLAS-science/DSD_atlas
+site: https://atlas-science.github.io/DSD_atlas/wip/
 intro: >-
   Every circle is a person who presented work at the Work in Progress (WiP) session of DSD and SEAA, the
   two Euromicro conferences held together every year: DSD on the design of digital hardware and embedded
