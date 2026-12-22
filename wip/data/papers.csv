@@ -1,168 +1,168 @@
-edition,year,kind,title,people,session,programme
-1,2012,session,WiP/Ph.D. - 1: Work in Progress / Ph.D. Symposium,Radu Calinescu; Konrad Kloeckner; Karl-Erwin Grosspietsch,,dsdseaawip2012.txt
-1,2012,paper,Cost-Efficient Resource Allocation for Multi-tier Web Applications in a Cloud Environment,Adnan Ashraf,WiP/Ph.D. - 1: Work in Progress / Ph.D. Symposium,dsdseaawip2012.txt
-1,2012,paper,Goal-Business Process Integration through Choreography within Enterprise Architecture,Cahit Gungor,WiP/Ph.D. - 1: Work in Progress / Ph.D. Symposium,dsdseaawip2012.txt
-1,2012,paper,Measuring Software Engineer Motivation in Globally Distributed Projects,Liva Šteinberga,WiP/Ph.D. - 1: Work in Progress / Ph.D. Symposium,dsdseaawip2012.txt
-1,2012,paper,QoS-enabled Middleware for Smart Grids,Abdel Rahman Alkhavaja; Luis Lino Ferreira; Michele Albano; Ricardo Garibay,WiP/Ph.D. - 1: Work in Progress / Ph.D. Symposium,dsdseaawip2012.txt
-1,2012,paper,A Proposal for Multidisciplinary Software for People with Autism,Eraldo Guerra; Felipe Furtado,WiP/Ph.D. - 1: Work in Progress / Ph.D. Symposium,dsdseaawip2012.txt
-1,2012,session,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,Radu Calinescu; Konrad Kloeckner; Karl-Erwin Grosspietsch,,dsdseaawip2012.txt
-1,2012,paper,Error-Resilient BDDs: A Preliminary Study,Lorenzo Lago; Anna Bernasconi; Valentina Ciriani,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,dsdseaawip2012.txt
-1,2012,paper,A Haskell-Based Programming Paradigm for Coarse-Grained Reconfigurable Arrays,Anja Niedermeier; Jan Kuper; Gerard Smit,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,dsdseaawip2012.txt
-1,2012,paper,High Breakdown Voltage and Switching Speed IGBT Design,A. Belous; I. Lovshenko; V. Nelayev; A. Turtsevich; I. Shelibak,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,dsdseaawip2012.txt
-1,2012,paper,Design Methodology for Implementing Multiplexer Based Ternary Logic Circuits Using Carbon Nanotube Field Effekt Transistor (CNFET),Chetan Vudadha; P. Sai Phaneendra; V. Sreehari; M.B. Srinivas,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,dsdseaawip2012.txt
-1,2012,paper,Algorithmic vs Architectural Optimizations in a C-Based PLC to FPGA Translation Environment,Christoforos Economakos; George Economakos,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,dsdseaawip2012.txt
-1,2012,paper,Visual Exploration of Changing FPGA Architectures in the VTR Project,Konstantin Nasartschuk; Kenneth B. Kent; Rainer Herpers,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,dsdseaawip2012.txt
-1,2012,paper,Design Synchronization after Partial Dynamic Reconfiguration of Fault Tolerant System,Lukas Miculka; Zdenek Kotasek,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,dsdseaawip2012.txt
-1,2012,paper,Analysis Approach for Safefy Critical Hardware using Neural Networks,M. Schmedes; A. Th. Schwarzbacher; B. Hoppe,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,dsdseaawip2012.txt
-2,2015,session,Work in Progress (DSD),Erwin Grosspietsch,,dsdseaawip2015.txt
-2,2015,paper,Towards an Interactive Dependability-Aware Design Space Exploration,Stefan Scharoba; Heinrich Theodor Vierhaus,Work in Progress (DSD),dsdseaawip2015.txt
-2,2015,paper,Experience with Monitoring Embedded Systems,Janusz Sosnowski; Marcin Iwínski,Work in Progress (DSD),dsdseaawip2015.txt
-2,2015,paper,On Identification of XOR Gates in AIGs,Ivon Hálacek; Petr Fiser; Jan Schmidt,Work in Progress (DSD),dsdseaawip2015.txt
-2,2015,paper,Adaptive-Reactive Cooperative System for Object Identification,Mónica Villaverde; David Pérez; Félix Moreno,Work in Progress (DSD),dsdseaawip2015.txt
-2,2015,paper,Towards an Adaptive Hardware Parallel Particle Filter,David Pérez; Mónica Villaverde; Félix Moreno,Work in Progress (DSD),dsdseaawip2015.txt
-2,2015,paper,Visible Light Communication Transceiver with On-Off Keying Modulation for on Board Automotive Dataloggers,Alessandro Fontanella; Gino Mario Bertolotti; Giovanni Danese; Francesco Leporati,Work in Progress (DSD),dsdseaawip2015.txt
-2,2015,paper,TCP/IP Packet Analyzer on a Zynq Platform,Benjamín Vega; Pedro P. Carballo; Pédro Hérnandez-Férnandez; Adrián Domínguez; Antonio Nunez,Work in Progress (DSD),dsdseaawip2015.txt
-2,2015,paper,Exploiting Paravirtualization to Support Time and Space Isolation in Multi-Core Platforms for the Avionic Domain,Dante Casalena; Fabio Federici; Luigi Pomante; Giacomo Valente; Danilo Andreetti; Dario Pascucci,Work in Progress (DSD),dsdseaawip2015.txt
-2,2015,paper,Enhancing a FPGA-Based SMP Embedded Platform with OpenMP Support and Unobtrusive System Monitor,Vittoriano Muttillo; Fabio Federici; Luigi Pomante; Giacomo Valente; Marco Faccio,Work in Progress (DSD),dsdseaawip2015.txt
-2,2015,paper,Software-Backed Caching and Virtual Addressing for Generated Accelerators in SoC FPGAs,Gerald Hempel; Markus Vogt; Jeronimo Castrillon; Christian Hochberger,Work in Progress (DSD),dsdseaawip2015.txt
-2,2015,paper,Optimising the Reset Functionality of Arduino Boards through Firmware Modification,Steffen Thielemans; Maite Bezurnatea; Jaques Tiberghien; Abdellah Touhafi; Kris Steenhaut,Work in Progress (DSD),dsdseaawip2015.txt
-2,2015,paper,Measurement Techniques for an Experimental Wireless Sensor Network Testbed,Maite Bezurnatea; Jaques Tiberghien; Kris Steenhaut,Work in Progress (DSD),dsdseaawip2015.txt
-2,2015,session,Work in Progress (SEAA),Konrad Kloeckner,,dsdseaawip2015.txt
-2,2015,paper,Predicting the Effort for Functional Safety in Product Lines,Stephan Baumgart; Ditmar Parmeza,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,Predicting Fault-Prone Methods Focusing on the Combination of Inner Comments and Documentation Comments,Hirohisa Aman; Sousuke Amasaki; Takashi Sasaki; Minoru Kawahara,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,Consistency Verification of State Machine Diagrams and Sequence Diagrams Using FDR,Tomoyuki Yokogawa; Sousuke Amasaki; Nao Igawa; Yoichiro Sato; Kazutami Arimoto; Hisashi Miyazaki,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,Formalization of Business Rules in Decision Making Process,Eva Zámecniková; Jitka Krelíková,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,Software Test Process Adherent to Lean Concepts,Dalvanira Santos Silva; Ana Paula C. C. Furtado,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,Testing Continuous Deployment with Lightweight Multi-Platform Throw-Away Containers,Christian Berger,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,OATS: An Automated Test System for OpenOCD,Luigi Pomante; Ivan De Cesaris; Stefano Dell´Osa,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,A Model-to Model Transformation Approach at Mechatronics-Based E/E System Design,Harald Sporer; Georg Macher; Christian Kreiner; Eugen Brenner,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,Towards Dynamic Planning for Cyber Physical Systems,Aneta Vulgarakis Feljan; Mahesh Babu Jayaraman; Ramamurthy Badrinath,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,A Novel Method for Fast Evaluation of Cyber-Physical Systems in Compliance with Functional Safety,Ralph Weissnegger; Christian Kreiner; Markus Pistauer; Christian Steger,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,Change Impact Analysis in System Families,Christopher Brink; Philip Heisig; Sabine Sachweh,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,Model-Driven Architecture for the Internet of Things,Florian Rademacher; Martin Peters; Sabine Sachweh,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,Mining for Project Management Skills in Social Enterprise Networks,Panos Fitsilis; Vassilis Gerogiannis; Leonidas Anthopoulos,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,Socially-Related Human Resource Allocation in Software Projects,Anthony Karageorgos; Elli Rapti; Vassilis Gerogiannis,Work in Progress (SEAA),dsdseaawip2015.txt
-2,2015,paper,Multi-Objective Scheduling of Software Project Portfolio Using Intelligent-Based Algorithms,Dimitrios Tselios; Pandelis Ipsilandis,Work in Progress (SEAA),dsdseaawip2015.txt
-3,2016,session,SEAA Work in Progress session,Konrad Kloeckner,,dsdseaawip2016.txt
-3,2016,paper,Using the Agile Adoption Framework to Assess Agility and Guide Improvements,Lucas Gren,SEAA Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,A Preliminary Survey on Evaluation Procedures in Cross-Company Defect Prediction Studies,Sousuke Amasaki; Yuto Miyake,SEAA Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,Reference Architecture for Self-Adaptive Microservice Systems,Krasimir Baylov; Aleksandar Dimov,SEAA Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,Exploring Problem Repositories in Software Projects,Janusz Sosnowski; Pawel Janczarek; Bartosz Dobrzynski,SEAA Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,Embedded System in Software Products,Farshad Saeidi; Farzad Sanati,SEAA Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,Identification of Reliability Bottlenecks in Smart Cities,Stanislav Chren; Barbora Buhnova; Bruno Rossi,SEAA Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,Towards Automated A/B/n Testing in Families of Smart Systems,Jan Bosch; Helena Holmström Olsson,SEAA Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,Encapsulated Software Build Environments on the example of a Self-Driving Heavy Vehicle,Christian Berger; Ola Benderus,SEAA Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,Towards Design-Space Exploration of Component Chains in Vehicle Software,Alessio Bucaioni; Antonio Cichetti; Federico Ciccozzi; Saad Mubeen; Alfonso Pierantonio; Mikael Sjödin,SEAA Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,SpARTA – State-Aware Fault Tree Analysis,Kai Höfig; Marc Zeller,SEAA Work in Progress session,dsdseaawip2016.txt
-3,2016,session,DSD Work in Progress session,Erwin Grosspietsch,,dsdseaawip2016.txt
-3,2016,paper,NLM-Based Authorization Framework for Improved User Content,Soeren Aagaard Mikkelsen; Rune Hylsberg Jacobsen,DSD Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,On the Influence of Hardware Technologies on the Vulnerability of Protected ECC Implementations,Ievgen Kabin; Estuardo Alpirez Bock; Christian Wittke; Dan Kreiser; Zoya Dyka; Peter Langendoerfer,DSD Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,Developing a Framework Dedicated to Wireless Protocol Property Validation during Simulation,Calypso Barnes; Jean-Marie Cottin; Francois Verdier; Alain Pegatoquet; Daniel Gaffé,DSD Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,Energy Efficient Security Module Configurations for Sensor Nodes,Carlos Andrés Lara-Nino; Arturo Díaz-Pérez; Miguel Morales-Sandoval,DSD Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,Comparison of FPNNs Approximation Capabilities,Martin Krcma; Zdenek Kotasek; Jakub Lojda; Jan Kastil,DSD Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,Towards a Template Based CPU-FPGA Acceleration Framework for Irregular Parallel Applications,Alexandru Amaricai,DSD Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,Proactive Network-on-Chip Path Setup for Message Passing Programs,Mohammad Azimi; Mehdi Modarressi,DSD Work in Progress session,dsdseaawip2016.txt
-3,2016,paper,A Dominator-Based Partitioning for Efficient Scheduling in Time-Triggered NoCs,Christian Schöler; René Krenz-Baath; Roman Obermaisser,DSD Work in Progress session,dsdseaawip2016.txt
-4,2017,session,WIP Session DSD,Erwin Grosspietsch,,dsdseaawip2017.txt
-4,2017,paper,Technological and Electrical Characteristics of High Temerature Schottky Diodes,A. Belous; M. Kutas; V. Solodukha; S. Shwedov; I. Lovshenko; V. Stempitsky,WIP Session DSD,dsdseaawip2017.txt
-4,2017,paper,Analysis of Analog Circuit of Biological Neuron,Ishu Sharma; Garima Joshi; Vishal Sharma,WIP Session DSD,dsdseaawip2017.txt
-4,2017,paper,Enhanced ZUC Stream Cipher Based on a Hyperschaotic Controller System,Mahdi Madani; Ilyas Benkhaddra; Camel Tanougast; Salim Chitroub; Loic Sieler,WIP Session DSD,dsdseaawip2017.txt
-4,2017,paper,Attack against Montgomery kP Implementation: Horizontal Address-Bit DPA ?,Ievgen Kabin; Zoya Dyka; Dan Kreiser; Peter Langendorfer,WIP Session DSD,dsdseaawip2017.txt
-4,2017,paper,HW/SW Co-Simulator for Embedded Heterogeneous Parallel Systems,D. Ciambrone; Vittoriano Muttillo; Giacomo Valente; Luigi Pomante,WIP Session DSD,dsdseaawip2017.txt
-4,2017,paper,CC4CS: A Unifying Statement-Level Performance Metric for HW/SW Technologies,V. Stoico; Vittoriano Muttillo; Giacomo Valente; Luigi Pomante; F. D. Antonio,WIP Session DSD,dsdseaawip2017.txt
-4,2017,paper,Towards Learning Humanoid Robot Control,Marek Danel; Miroslav Skrbek,WIP Session DSD,dsdseaawip2017.txt
-4,2017,paper,Dynamic Reconfiguration as Countermeasure against DPA,Stanislav Jerabek; Jan Schmidt; Martin Novotný,WIP Session DSD,dsdseaawip2017.txt
-4,2017,paper,Cyber Physical System for Stress Monitoring in Individuals and Groups,Radovan Stojanovic; Andrej Skraba; Andrej Kolozvari; Davorin Kofjac; Vladimir Stanovov; Eugene Semenkin,WIP Session DSD,dsdseaawip2017.txt
-4,2017,session,WIP Session SEAA,Konrad Kloeckner,,dsdseaawip2017.txt
-4,2017,paper,Problems of Software Development Documentation: A Survey,Clovis Holanda do Nascimento; Vinicius Cardoso Garcia; Carlo Marcelo Revoredo; Ricardo Alexandre Afonso,WIP Session SEAA,dsdseaawip2017.txt
-4,2017,paper,Social Influence in Agile Requirements Engineering,Lucas Gren,WIP Session SEAA,dsdseaawip2017.txt
-4,2017,paper,Requirements Engineering Based on Automatically Mining of Online Data – Work in Progress,Huishi Yin; Dietmar Pfahl,WIP Session SEAA,dsdseaawip2017.txt
-4,2017,paper,c-RSL: A Context-Aware Software Requirement Specification Language,José Bocanegra; Jaime Pavlich-Mariscal; Angela Carille-Ramos,WIP Session SEAA,dsdseaawip2017.txt
-4,2017,paper,Experience-Based Calculation of Software Projects,Axel Kalenborn; Anne Hess; Michael Käs; Hartmut Schmitt,WIP Session SEAA,dsdseaawip2017.txt
-4,2017,paper,A Metamodelling Ecosystem for Improving Healthy Life Style in Patient Self Management,Ludovico Iovino,WIP Session SEAA,dsdseaawip2017.txt
-5,2018,session,WiP DSD - Work in Progress,Karl-Erwin Grosspietsch,,dsdseaawip2018.txt
-5,2018,paper,On the White-Box Cryptography: Design and Integration of High Performance & Lightweight Encryption,Agamemnon Antoniadis; Nicolas Sklavos,WiP DSD - Work in Progress,dsdseaawip2018.txt
-5,2018,paper,Integration of Partial Models of Multi-Agent Systems through Abstraction,Marina Rantanen Modeer; Sebastian Engell,WiP DSD - Work in Progress,dsdseaawip2018.txt
-5,2018,paper,Addressing the Execution Control Problem in Mixed-Criticality Systems,Dávid Juhász; Axel Jantsch,WiP DSD - Work in Progress,dsdseaawip2018.txt
-5,2018,paper,Scenario-aware Reconfigurable Convolutional Neural Networks (SA-RCNN) Implementation on FPGA,Kun-Chih (Jimmy) Chen; Ya-Wei (Connie) Huang,WiP DSD - Work in Progress,dsdseaawip2018.txt
-5,2018,paper,A Secure Scalable Dual-Field Multiplier for ECC,Ievgen Kabin; Dan Kreiser; Zoya Dyka; Peter Langendoerfer,WiP DSD - Work in Progress,dsdseaawip2018.txt
-5,2018,paper,Highly Integrated Low-Complexity Ultra Sound Beamformer with Dynamic Focussing,Oscal T.-C. Chen; Yu-Zhi Ma; Guo-Zua Wu; Chih-Chi Chang,WiP DSD - Work in Progress,dsdseaawip2018.txt
-5,2018,paper,An Efficient Signal Processing Technique for Phased Arrays in Satellite Communications,Ehsan Haj Mirza Alian; Mohsen Raeis Zadeh; Hossein Gharaei Garakani; Safieddin Safavi-Naeini,WiP DSD - Work in Progress,dsdseaawip2018.txt
-5,2018,paper,"Feasable Wearable System for Research, Development and Education on Stress Monitoring",Radovan Stojanovic; Andrej Skraba; Davorin Kofjac,WiP DSD - Work in Progress,dsdseaawip2018.txt
-5,2018,paper,Features of the Penetrating Radiation Effect on the Electronic Components Characteristics for Aerospace Vehicles Data Processing Systems,A. Belous; M. Kutas; V. Solodukha; I. Lovshenko; V. Stempitsky,WiP DSD - Work in Progress,dsdseaawip2018.txt
-5,2018,session,Work in Progress (SEAA),Konrad Klöckner,,dsdseaawip2018.txt
-5,2018,paper,Runtime Mission Reconfiguration via Decentralized and Distributed Architectures,Gabriella Fiore; Davide Di Ruscio; Patrizio Pelliccione,Work in Progress (SEAA),dsdseaawip2018.txt
-5,2018,paper,Model Transformation of Application Software Component from Classic to Adaptive AUTOSAR: An Approach to Migrate Software Components,Sangita De; Michael Niklas; Juergen Mottok; Premek Brada,Work in Progress (SEAA),dsdseaawip2018.txt
-5,2018,paper,An In-Vehicle Contact-less Heartbeat Monitoring System Using UWB Sensor,Nao Igawa; Tomoyuki Yokogawa; Yoichiro Sato; Kazutami Arimoto; Isao Kayano,Work in Progress (SEAA),dsdseaawip2018.txt
-5,2018,paper,Towards Mitigating Security Risks in Cyber Physical System,Maryam Zahid; Irum Inayat; Faiza Allah Bukhsh,Work in Progress (SEAA),dsdseaawip2018.txt
-5,2018,paper,Towards Advanced Resource Constructs in Business Process Simulation,Sander Peters; Remco Dijkman; Paul Grefen,Work in Progress (SEAA),dsdseaawip2018.txt
-5,2018,paper,"Microservices, Continuous Architecture, and Technical Debt Interest",Valentina Lenarduzzi; Davide Taibi,Work in Progress (SEAA),dsdseaawip2018.txt
-6,2020,session,WiP,Karl-Erwin Grosspietsch; Konrad Kloeckner,,dsdseaawip2020.txt
-6,2020,paper,The Evolution of the DEEP Model to Enable Product Road Mapping in Dynamic Market Environments,Stefan Trieflinger; Jürgen Münch; Dominic Lang,WiP,dsdseaawip2020.txt
-6,2020,paper,Professional Capacity Building in Intelligent Transportation Systems,Lasanthi Gamage,WiP,dsdseaawip2020.txt
-6,2020,paper,Practical Use of Windows Data Collector Process and Testing Analysis,Daniel Elambo Atonge; Shokhista Ergasheva; Artem Kruglov; Giancarlo Succi,WiP,dsdseaawip2020.txt
-6,2020,paper,An Empirical Analysis of Success Factors in the Adoption of the Scaled Agile Framework – First Outcomes from an Empirical Study,Dilshat Salikhov; Giancarlo Succi; Alexander Tormasov,WiP,dsdseaawip2020.txt
-6,2020,paper,Toward Understanding the Conditions that Promote Higher Attention in Software Developments – A First step on Music and Standups,Rozaliya Amirova; Sergey Masyagin; Anastasia Reprintseva; Giancarlo Succi; Herman Tarasau,WiP,dsdseaawip2020.txt
-7,2023,session,Work in Progress (WiP),Genci Capi; Zenepe Satka,,dsdseaawip2023.txt
-7,2023,paper,Development of an Intelligent Compact Crawler Robot for House Foundation Inspection,Keiichiro Masuda; Goragod Pongthanisorn; Genci Capi,Work in Progress (WiP),dsdseaawip2023.txt
-7,2023,paper,A Simple Embedded System for Solar Tracking,Danko Milić; Radovan Stojanovic,Work in Progress (WiP),dsdseaawip2023.txt
-7,2023,paper,Recycling of Circuit Boards by Robot Manipulator Using Stereo Vision and Deep Learning,Yuho Takahashi; Goragod Pongthanisorn; Genci Capi,Work in Progress (WiP),dsdseaawip2023.txt
-7,2023,paper,Towards Modelling 5G Communication in Software Architectures of Vehicular CPS,Zenepe Satka; Saad Mubeen; Mohammad Ashjaei; John Lundbäck,Work in Progress (WiP),dsdseaawip2023.txt
-7,2023,paper,A Brief of Distributed Data Processing,Clemente Izurieta; Nate Woods; Ann Marie Reinhold,Work in Progress (WiP),dsdseaawip2023.txt
-7,2023,paper,How Can Simulation-based Safety Testing Help Understand the Real-World Safety of Autonomous Driving Systems?,Fauzia Khan; Laima Dalbina; Hina Anwar; Dietmar Pfahl,Work in Progress (WiP),dsdseaawip2023.txt
-7,2023,paper,Applying Software Quality in Use Standards to Improve Scientific Software Selection,Yvette D. Hastings; Ann Marie Reinhold,Work in Progress (WiP),dsdseaawip2023.txt
-7,2023,paper,An Evaluation of Word Embeddings on Vulnerability Prediction with Software Metrics,Sousuke Amasaki; Tomoyuki Yokogawa; Hirohisa Aman,Work in Progress (WiP),dsdseaawip2023.txt
-7,2023,paper,"An Experimental Platform for Fall Detection Using Beacon, Node MCU and MATLAB",Jovan Djurkovic; Radovan Stojanovic; Betim Cico,Work in Progress (WiP),dsdseaawip2023.txt
-8,2024,session,Work in Progress (WiP),,,dsdseaawip2024.txt
-8,2024,paper,On Exploiting PSOP Decomposition for Quantum Synthesis,Anna Bernasconi; Valentina Ciriani; Gianmarco Cuciniello; Asma Taheri Monfared,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,COSOI: True Random Number Generator Based on Coherent Sampling using the FD-SOI technology,Licinius Benea; Florian Pebay-Peyroula; Mikael Carmona; Romain Wacquez,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Towards Sustainable Electronic Design Automation Flow: A Joint Approach Based on Complexity Metrics,Virginie Delalot; Chouki Aktouf; Gilles Fritz; Bastien Gratreaux; Nermine Ali; Lilia Zaourar,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Immersive Environments with Haptic Technology for the Control of an Industrial Robotic Arm,Wilman Paucar; Gustavo Caiza; William Oñate; Morelva Saeteros,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Development of a Firearms and Target Weapons Recognition and Alerting System Applying Artificial Intelligence,Jhonny Jimenez; Jhonatan Toscano; William Oñate; Gustavo Caiza,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Comparing Approaches for Prioritizing and Selecting Scenarios in Simulation-based Safety Testing of Automated Driving Systems,Fauzia Khan; Hina Anwar; Dietmar Pfahl,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Log Frequency Analysis for Anomaly Detection in Cloud Environments at Ericsson,Prathyusha Bendapudi; Vera Simon; Deepika Badampudi,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Towards Real-time Object Detection for Safety Analysis in an ML-Enabled System Simulation,Jubril Gbolahan Adigun; Patrick Aschenbrenner; Michael Felderer,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Tapping in a Remote Vehicle’s onboard LLM to Complement the Ego Vehicle’s Field-of-View,Malsha Ashani Mahawatta Dona; Beatriz Cabrero-Daniel; Yinan Yu; Christian Berger,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,A Systematic Analysis of MLOps Features and Platforms,Leonhard Faubel; Klaus Schmid,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Using GPT-4 for Source Code Documentation,Magdalena Kneidinger; Markus Feneberger; Reinhold Plösch,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Resistance of Radiation Tolerant TMR Shift Registers to Optical Fault Injections,Dmytro Petryk; Peter Langendorfer; Zoya Dyka,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Accelerating Cryptographic Algorithms on RISC-V cores using Carryless Multiplication,Simi Sukumaran; Tripti S Warrier; Babu P S; Neel Gala,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,opoSoM: A Modular Measurement Platform for Dynamic Power Consumption of SoCs,Kristóf Kanics; Meinhard Kissich; Gerhard Wirrer; Tobias Scheipel; Marcel Baunach,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,An Open-source HLS Fully Parameterizable Matrix Multiplication Library for AMD FPGAs,Angelos Athanasiadis; Nikolaos Tampouratzis; Ioannis Papaefstathiou,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Culsans: An Efficient Snoop-based Coherency Unit for the CVA6 Open Source RISC-V application processor,Riccardo Tedeschi; Luca Valente; Gianmarco Ottavi; Enrico Zelioli; Nils Wistoff; Massimiliano Giacometti; Abdul Basit Sajjad; Luca Benini; Davide Rossi,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Many a Little Makes a Mickle: On Micro-Optimisation of Containerised Microservices,Zheng Li,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Optimizing End-to-End test execution: Unleashing the Resource Dispatcher - WiP,Cristian Augusto; Jesús Morán; Claudio de la Riva; Javier Tuya,Work in Progress (WiP),dsdseaawip2024.txt
-8,2024,paper,Project Security Using Analytical Time Evaluation Techniques,Maksim Goman,Work in Progress (WiP),dsdseaawip2024.txt
-9,2025,session,Work in Progress (WiP),,,dsdseaawip2025.txt
-9,2025,paper,Simply-V: A RISC-V Reconfigurable Playground Soft-SoC for Open Hardware Research and Fast Prototyping,Vincenzo Maisto; Stefano Mercogliano; Manuel Maddaluno; Alessandro Cilardo,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,Towards Trustworthy Adaptation of Cyber-Physical Production Systems with Contract-Based Design,Hossein Rahmani; Kristof Meixner; Stefan Biffl,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,Enhancing Public Safety Situational Awareness Using Edge Intelligence,Pedro Lira; Stefano Loss; Karine Costa; Daniel Araújo; Aluizio Rocha Neto; Nelio Cacho; Thais Batista; Everton Cavalcante; Frederico Lopes; Eduardo Nogueira,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,Efficient Neural Network Reduction for AI-on-the-edge Applications through Structural Compression,Adriano Puglisi; Flavia Monti; Christian Napoli; Massimo Mecella,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,Towards Optimized Arithmetic Circuits with MLIR,Louis Ledoux; Pierre Cochard; Florent de Dinechin,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,Towards the evaluation of the Arrowhead SoA in ITS,Luís Ribeiro; Tiago Costa; Ricardo Severino; Luis Lino Ferreira,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,Human Activity Recognition Using SVM-based on micro-Doppler Radar Data Classification,Claire Béranger; Alexandre Bordat; Petr Dobias; Ngoc-Son Vu; Julien Le Kernec; David Guyard; Olivier Romain,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,Queryable Microarchitecture Knowledge Base using Retrieval-Augmented Generation,Vignesh Manjunath; Jesus Pestana; Tobias Scheipel; Marcel Baunach,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,Prompt-to-Metric: LLMs and Graph Algorithms for Platform Ecosystem Health Monitoring,Shady Hegazy; Muhammad Ammar; Christoph Elsner; Jan Bosch; Helena Holmström Olsson,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,CRC: Compressed Reservoir Computing on FPGA via Joint HSIC LASSO-based Pruning and Quantization,Atousa Jafari; Hassan Ghasemzadeh Mohammadi; Marco Platzner,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,Towards a Distributed Quantized Machine Learning Inference Using Commodity SoC-FPGAs Using FINN,Mathieu Hannoun; Stepahne Zuckerman; Olivier Romain,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,Optimal Graph Model Schema Injection for Large Language Model-Generated Cypher Queries,Shady Hegazy; Nouman Nusrallah; Christoph Elsner; Jan Bosch; Helena Holmström Olsson,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,Reliability-Aware Hyperparameter Optimization for ANN-to-SNN Conversion,Saeed Sharifian; Mahdi Taheri; Vahid Rashtchi; Ali Azarpeyvand; Christian Herglotz; Maksim Jenihhin,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,Multi Hardware-Attack Dataset and ML-based Detection Using Processor Stress Patterns on x86,David Andreu; Beatriz Otero; Ramon Canal,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,An Approach for Automotive ECU Diagnosis via Ethernet Snooping & Microcontroller Tracing,Zafer Attal; Matthias Ernst; Gasper Skvarc Bozic; Ibai Irigoyen Ceberio; Albrecht Mayer; Thomas Wild; Andreas Herkersdorf,Work in Progress (WiP),dsdseaawip2025.txt
-9,2025,paper,Patterns in Design of Microservices Architecture: IT Practitioners' Perspective,Vadim Peczyński; Joanna Szłapczyńska; Anna Szopińska,Work in Progress (WiP),dsdseaawip2025.txt
-10,2026,session,Work in Progress (WiP),,,dsdseaawip2026.txt
-10,2026,paper,Autotuned Distribution of Multi-DNN Workloads on Multi-Accelerator SoCs,Federico Nicolás Peccia; Avik Bhatnagar; Oliver Bringmann,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,Clock-glitch Fault Characterization by Timing Comparison with Laser Fault Injection,Ludovic Claudepierre; Edna Rocio Ferrucho-Alvarez; Laurent Le Brizoual; Laurent Pichon,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,Dolunay: Architectural Support for Independent Thread Scheduling in a RISC-V SIMT Accelerator,Ahmet Zahit Can; Erkan Uslu,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,Operation Count as a Performance Predictor: An Empirical Study of Lightweight AEAD Schemes,Raphaël Wintersdorff; Renaud Pacalet; Laurent Sauvage,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,Instruction Flow Amplifier: A Novel Architecture for In-Order Processor Front-End Optimization,João Antônio Temochko Andre; Alexandre Beletti Ferreira,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,A Dual-Head Model for Host based Intrusion Detection on System-Call traces,Matthias Dippold; Sofia Maragkou; Matthias Wess; Thilo Sauter; Grigorios Chrysos; Sotiris Ioannidis,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,A Compiler-Aware Framework for Partitioned Neural Network Inference on FPGA DPUs,Federico Buccellato; Luca Mannini; Corrado De Sio,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,An Exploratory Study on Code Smells Detection and Refactoring using LLMs,Giorgia Paisi; Francesca Arcelli Fontana; Bartosz Walter,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,Microservice Decomposition using Many-Objective Optimization,Vadim Peczyński; Joanna Szłapczyńska,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,Knowledge Retrieval Architectures for AI-Assisted Software Development: From Static Context to Autonomous Development Agents,Norbert Fijałek; Ilona Bluemke; Piotr Gawrysiak,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,SIAM DSL: Accessible Structured Text for Bridging the Architecture-Impact Gap in Cyber-Physical Production Systems,Stefan Biffl; Tobias Bein; Sebastian Kropatschek; Kristof Meixner; Arndt Lüder,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,Large Language Models for Software Architecture Design Support in Self-Adaptive Systems: Early Insights from an Exploratory Systematic Review,Nadeem Abbas; Nazia Shahzadi,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,Study of PicoTDC Performance for FIT Detector Upgrade in ALICE Experiment at CERN,Łukasz Drzensla; Sebastian Koryciak; Olksandr Savchenko; Paweł Russek,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,Design and Implementation of Three-stage RISC-V Microprocessor for Education,Jan Ber,Work in Progress (WiP),dsdseaawip2026.txt
-10,2026,paper,A Low-Power ADC-Free Resistive Sensor Readout Circuit for μC-Based Microsystems,João Maia Aguiar; José Machado da Silva,Work in Progress (WiP),dsdseaawip2026.txt
+edition,year,kind,title,people,session,track,programme
+1,2012,session,WiP/Ph.D. - 1: Work in Progress / Ph.D. Symposium,Radu Calinescu; Konrad Kloeckner; Karl-Erwin Grosspietsch,,,dsdseaawip2012.txt
+1,2012,paper,Cost-Efficient Resource Allocation for Multi-tier Web Applications in a Cloud Environment,Adnan Ashraf,WiP/Ph.D. - 1: Work in Progress / Ph.D. Symposium,,dsdseaawip2012.txt
+1,2012,paper,Goal-Business Process Integration through Choreography within Enterprise Architecture,Cahit Gungor,WiP/Ph.D. - 1: Work in Progress / Ph.D. Symposium,,dsdseaawip2012.txt
+1,2012,paper,Measuring Software Engineer Motivation in Globally Distributed Projects,Liva Šteinberga,WiP/Ph.D. - 1: Work in Progress / Ph.D. Symposium,,dsdseaawip2012.txt
+1,2012,paper,QoS-enabled Middleware for Smart Grids,Abdel Rahman Alkhavaja; Luis Lino Ferreira; Michele Albano; Ricardo Garibay,WiP/Ph.D. - 1: Work in Progress / Ph.D. Symposium,,dsdseaawip2012.txt
+1,2012,paper,A Proposal for Multidisciplinary Software for People with Autism,Eraldo Guerra; Felipe Furtado,WiP/Ph.D. - 1: Work in Progress / Ph.D. Symposium,,dsdseaawip2012.txt
+1,2012,session,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,Radu Calinescu; Konrad Kloeckner; Karl-Erwin Grosspietsch,,,dsdseaawip2012.txt
+1,2012,paper,Error-Resilient BDDs: A Preliminary Study,Lorenzo Lago; Anna Bernasconi; Valentina Ciriani,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,,dsdseaawip2012.txt
+1,2012,paper,A Haskell-Based Programming Paradigm for Coarse-Grained Reconfigurable Arrays,Anja Niedermeier; Jan Kuper; Gerard Smit,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,,dsdseaawip2012.txt
+1,2012,paper,High Breakdown Voltage and Switching Speed IGBT Design,A. Belous; I. Lovshenko; V. Nelayev; A. Turtsevich; I. Shelibak,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,,dsdseaawip2012.txt
+1,2012,paper,Design Methodology for Implementing Multiplexer Based Ternary Logic Circuits Using Carbon Nanotube Field Effekt Transistor (CNFET),Chetan Vudadha; P. Sai Phaneendra; V. Sreehari; M.B. Srinivas,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,,dsdseaawip2012.txt
+1,2012,paper,Algorithmic vs Architectural Optimizations in a C-Based PLC to FPGA Translation Environment,Christoforos Economakos; George Economakos,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,,dsdseaawip2012.txt
+1,2012,paper,Visual Exploration of Changing FPGA Architectures in the VTR Project,Konstantin Nasartschuk; Kenneth B. Kent; Rainer Herpers,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,,dsdseaawip2012.txt
+1,2012,paper,Design Synchronization after Partial Dynamic Reconfiguration of Fault Tolerant System,Lukas Miculka; Zdenek Kotasek,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,,dsdseaawip2012.txt
+1,2012,paper,Analysis Approach for Safefy Critical Hardware using Neural Networks,M. Schmedes; A. Th. Schwarzbacher; B. Hoppe,WiP/Ph.D. - 2: Work in Progress / Ph.D. Symposium,,dsdseaawip2012.txt
+2,2015,session,Work in Progress (DSD),Erwin Grosspietsch,,,dsdseaawip2015.txt
+2,2015,paper,Towards an Interactive Dependability-Aware Design Space Exploration,Stefan Scharoba; Heinrich Theodor Vierhaus,Work in Progress (DSD),,dsdseaawip2015.txt
+2,2015,paper,Experience with Monitoring Embedded Systems,Janusz Sosnowski; Marcin Iwínski,Work in Progress (DSD),,dsdseaawip2015.txt
+2,2015,paper,On Identification of XOR Gates in AIGs,Ivon Hálacek; Petr Fiser; Jan Schmidt,Work in Progress (DSD),,dsdseaawip2015.txt
+2,2015,paper,Adaptive-Reactive Cooperative System for Object Identification,Mónica Villaverde; David Pérez; Félix Moreno,Work in Progress (DSD),,dsdseaawip2015.txt
+2,2015,paper,Towards an Adaptive Hardware Parallel Particle Filter,David Pérez; Mónica Villaverde; Félix Moreno,Work in Progress (DSD),,dsdseaawip2015.txt
+2,2015,paper,Visible Light Communication Transceiver with On-Off Keying Modulation for on Board Automotive Dataloggers,Alessandro Fontanella; Gino Mario Bertolotti; Giovanni Danese; Francesco Leporati,Work in Progress (DSD),,dsdseaawip2015.txt
+2,2015,paper,TCP/IP Packet Analyzer on a Zynq Platform,Benjamín Vega; Pedro P. Carballo; Pédro Hérnandez-Férnandez; Adrián Domínguez; Antonio Nunez,Work in Progress (DSD),,dsdseaawip2015.txt
+2,2015,paper,Exploiting Paravirtualization to Support Time and Space Isolation in Multi-Core Platforms for the Avionic Domain,Dante Casalena; Fabio Federici; Luigi Pomante; Giacomo Valente; Danilo Andreetti; Dario Pascucci,Work in Progress (DSD),,dsdseaawip2015.txt
+2,2015,paper,Enhancing a FPGA-Based SMP Embedded Platform with OpenMP Support and Unobtrusive System Monitor,Vittoriano Muttillo; Fabio Federici; Luigi Pomante; Giacomo Valente; Marco Faccio,Work in Progress (DSD),,dsdseaawip2015.txt
+2,2015,paper,Software-Backed Caching and Virtual Addressing for Generated Accelerators in SoC FPGAs,Gerald Hempel; Markus Vogt; Jeronimo Castrillon; Christian Hochberger,Work in Progress (DSD),,dsdseaawip2015.txt
+2,2015,paper,Optimising the Reset Functionality of Arduino Boards through Firmware Modification,Steffen Thielemans; Maite Bezurnatea; Jaques Tiberghien; Abdellah Touhafi; Kris Steenhaut,Work in Progress (DSD),,dsdseaawip2015.txt
+2,2015,paper,Measurement Techniques for an Experimental Wireless Sensor Network Testbed,Maite Bezurnatea; Jaques Tiberghien; Kris Steenhaut,Work in Progress (DSD),,dsdseaawip2015.txt
+2,2015,session,Work in Progress (SEAA),Konrad Kloeckner,,,dsdseaawip2015.txt
+2,2015,paper,Predicting the Effort for Functional Safety in Product Lines,Stephan Baumgart; Ditmar Parmeza,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,Predicting Fault-Prone Methods Focusing on the Combination of Inner Comments and Documentation Comments,Hirohisa Aman; Sousuke Amasaki; Takashi Sasaki; Minoru Kawahara,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,Consistency Verification of State Machine Diagrams and Sequence Diagrams Using FDR,Tomoyuki Yokogawa; Sousuke Amasaki; Nao Igawa; Yoichiro Sato; Kazutami Arimoto; Hisashi Miyazaki,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,Formalization of Business Rules in Decision Making Process,Eva Zámecniková; Jitka Krelíková,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,Software Test Process Adherent to Lean Concepts,Dalvanira Santos Silva; Ana Paula C. C. Furtado,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,Testing Continuous Deployment with Lightweight Multi-Platform Throw-Away Containers,Christian Berger,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,OATS: An Automated Test System for OpenOCD,Luigi Pomante; Ivan De Cesaris; Stefano Dell´Osa,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,A Model-to Model Transformation Approach at Mechatronics-Based E/E System Design,Harald Sporer; Georg Macher; Christian Kreiner; Eugen Brenner,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,Towards Dynamic Planning for Cyber Physical Systems,Aneta Vulgarakis Feljan; Mahesh Babu Jayaraman; Ramamurthy Badrinath,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,A Novel Method for Fast Evaluation of Cyber-Physical Systems in Compliance with Functional Safety,Ralph Weissnegger; Christian Kreiner; Markus Pistauer; Christian Steger,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,Change Impact Analysis in System Families,Christopher Brink; Philip Heisig; Sabine Sachweh,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,Model-Driven Architecture for the Internet of Things,Florian Rademacher; Martin Peters; Sabine Sachweh,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,Mining for Project Management Skills in Social Enterprise Networks,Panos Fitsilis; Vassilis Gerogiannis; Leonidas Anthopoulos,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,Socially-Related Human Resource Allocation in Software Projects,Anthony Karageorgos; Elli Rapti; Vassilis Gerogiannis,Work in Progress (SEAA),,dsdseaawip2015.txt
+2,2015,paper,Multi-Objective Scheduling of Software Project Portfolio Using Intelligent-Based Algorithms,Dimitrios Tselios; Pandelis Ipsilandis,Work in Progress (SEAA),,dsdseaawip2015.txt
+3,2016,session,SEAA Work in Progress session,Konrad Kloeckner,,,dsdseaawip2016.txt
+3,2016,paper,Using the Agile Adoption Framework to Assess Agility and Guide Improvements,Lucas Gren,SEAA Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,A Preliminary Survey on Evaluation Procedures in Cross-Company Defect Prediction Studies,Sousuke Amasaki; Yuto Miyake,SEAA Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,Reference Architecture for Self-Adaptive Microservice Systems,Krasimir Baylov; Aleksandar Dimov,SEAA Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,Exploring Problem Repositories in Software Projects,Janusz Sosnowski; Pawel Janczarek; Bartosz Dobrzynski,SEAA Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,Embedded System in Software Products,Farshad Saeidi; Farzad Sanati,SEAA Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,Identification of Reliability Bottlenecks in Smart Cities,Stanislav Chren; Barbora Buhnova; Bruno Rossi,SEAA Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,Towards Automated A/B/n Testing in Families of Smart Systems,Jan Bosch; Helena Holmström Olsson,SEAA Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,Encapsulated Software Build Environments on the example of a Self-Driving Heavy Vehicle,Christian Berger; Ola Benderus,SEAA Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,Towards Design-Space Exploration of Component Chains in Vehicle Software,Alessio Bucaioni; Antonio Cichetti; Federico Ciccozzi; Saad Mubeen; Alfonso Pierantonio; Mikael Sjödin,SEAA Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,SpARTA – State-Aware Fault Tree Analysis,Kai Höfig; Marc Zeller,SEAA Work in Progress session,,dsdseaawip2016.txt
+3,2016,session,DSD Work in Progress session,Erwin Grosspietsch,,,dsdseaawip2016.txt
+3,2016,paper,NLM-Based Authorization Framework for Improved User Content,Soeren Aagaard Mikkelsen; Rune Hylsberg Jacobsen,DSD Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,On the Influence of Hardware Technologies on the Vulnerability of Protected ECC Implementations,Ievgen Kabin; Estuardo Alpirez Bock; Christian Wittke; Dan Kreiser; Zoya Dyka; Peter Langendoerfer,DSD Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,Developing a Framework Dedicated to Wireless Protocol Property Validation during Simulation,Calypso Barnes; Jean-Marie Cottin; Francois Verdier; Alain Pegatoquet; Daniel Gaffé,DSD Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,Energy Efficient Security Module Configurations for Sensor Nodes,Carlos Andrés Lara-Nino; Arturo Díaz-Pérez; Miguel Morales-Sandoval,DSD Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,Comparison of FPNNs Approximation Capabilities,Martin Krcma; Zdenek Kotasek; Jakub Lojda; Jan Kastil,DSD Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,Towards a Template Based CPU-FPGA Acceleration Framework for Irregular Parallel Applications,Alexandru Amaricai,DSD Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,Proactive Network-on-Chip Path Setup for Message Passing Programs,Mohammad Azimi; Mehdi Modarressi,DSD Work in Progress session,,dsdseaawip2016.txt
+3,2016,paper,A Dominator-Based Partitioning for Efficient Scheduling in Time-Triggered NoCs,Christian Schöler; René Krenz-Baath; Roman Obermaisser,DSD Work in Progress session,,dsdseaawip2016.txt
+4,2017,session,WIP Session DSD,Erwin Grosspietsch,,,dsdseaawip2017.txt
+4,2017,paper,Technological and Electrical Characteristics of High Temerature Schottky Diodes,A. Belous; M. Kutas; V. Solodukha; S. Shwedov; I. Lovshenko; V. Stempitsky,WIP Session DSD,,dsdseaawip2017.txt
+4,2017,paper,Analysis of Analog Circuit of Biological Neuron,Ishu Sharma; Garima Joshi; Vishal Sharma,WIP Session DSD,,dsdseaawip2017.txt
+4,2017,paper,Enhanced ZUC Stream Cipher Based on a Hyperschaotic Controller System,Mahdi Madani; Ilyas Benkhaddra; Camel Tanougast; Salim Chitroub; Loic Sieler,WIP Session DSD,,dsdseaawip2017.txt
+4,2017,paper,Attack against Montgomery kP Implementation: Horizontal Address-Bit DPA ?,Ievgen Kabin; Zoya Dyka; Dan Kreiser; Peter Langendorfer,WIP Session DSD,,dsdseaawip2017.txt
+4,2017,paper,HW/SW Co-Simulator for Embedded Heterogeneous Parallel Systems,D. Ciambrone; Vittoriano Muttillo; Giacomo Valente; Luigi Pomante,WIP Session DSD,,dsdseaawip2017.txt
+4,2017,paper,CC4CS: A Unifying Statement-Level Performance Metric for HW/SW Technologies,V. Stoico; Vittoriano Muttillo; Giacomo Valente; Luigi Pomante; F. D. Antonio,WIP Session DSD,,dsdseaawip2017.txt
+4,2017,paper,Towards Learning Humanoid Robot Control,Marek Danel; Miroslav Skrbek,WIP Session DSD,,dsdseaawip2017.txt
+4,2017,paper,Dynamic Reconfiguration as Countermeasure against DPA,Stanislav Jerabek; Jan Schmidt; Martin Novotný,WIP Session DSD,,dsdseaawip2017.txt
+4,2017,paper,Cyber Physical System for Stress Monitoring in Individuals and Groups,Radovan Stojanovic; Andrej Skraba; Andrej Kolozvari; Davorin Kofjac; Vladimir Stanovov; Eugene Semenkin,WIP Session DSD,,dsdseaawip2017.txt
+4,2017,session,WIP Session SEAA,Konrad Kloeckner,,,dsdseaawip2017.txt
+4,2017,paper,Problems of Software Development Documentation: A Survey,Clovis Holanda do Nascimento; Vinicius Cardoso Garcia; Carlo Marcelo Revoredo; Ricardo Alexandre Afonso,WIP Session SEAA,,dsdseaawip2017.txt
+4,2017,paper,Social Influence in Agile Requirements Engineering,Lucas Gren,WIP Session SEAA,,dsdseaawip2017.txt
+4,2017,paper,Requirements Engineering Based on Automatically Mining of Online Data – Work in Progress,Huishi Yin; Dietmar Pfahl,WIP Session SEAA,,dsdseaawip2017.txt
+4,2017,paper,c-RSL: A Context-Aware Software Requirement Specification Language,José Bocanegra; Jaime Pavlich-Mariscal; Angela Carille-Ramos,WIP Session SEAA,,dsdseaawip2017.txt
+4,2017,paper,Experience-Based Calculation of Software Projects,Axel Kalenborn; Anne Hess; Michael Käs; Hartmut Schmitt,WIP Session SEAA,,dsdseaawip2017.txt
+4,2017,paper,A Metamodelling Ecosystem for Improving Healthy Life Style in Patient Self Management,Ludovico Iovino,WIP Session SEAA,,dsdseaawip2017.txt
+5,2018,session,WiP DSD - Work in Progress,Karl-Erwin Grosspietsch,,,dsdseaawip2018.txt
+5,2018,paper,On the White-Box Cryptography: Design and Integration of High Performance & Lightweight Encryption,Agamemnon Antoniadis; Nicolas Sklavos,WiP DSD - Work in Progress,,dsdseaawip2018.txt
+5,2018,paper,Integration of Partial Models of Multi-Agent Systems through Abstraction,Marina Rantanen Modeer; Sebastian Engell,WiP DSD - Work in Progress,,dsdseaawip2018.txt
+5,2018,paper,Addressing the Execution Control Problem in Mixed-Criticality Systems,Dávid Juhász; Axel Jantsch,WiP DSD - Work in Progress,,dsdseaawip2018.txt
+5,2018,paper,Scenario-aware Reconfigurable Convolutional Neural Networks (SA-RCNN) Implementation on FPGA,Kun-Chih (Jimmy) Chen; Ya-Wei (Connie) Huang,WiP DSD - Work in Progress,,dsdseaawip2018.txt
+5,2018,paper,A Secure Scalable Dual-Field Multiplier for ECC,Ievgen Kabin; Dan Kreiser; Zoya Dyka; Peter Langendoerfer,WiP DSD - Work in Progress,,dsdseaawip2018.txt
+5,2018,paper,Highly Integrated Low-Complexity Ultra Sound Beamformer with Dynamic Focussing,Oscal T.-C. Chen; Yu-Zhi Ma; Guo-Zua Wu; Chih-Chi Chang,WiP DSD - Work in Progress,,dsdseaawip2018.txt
+5,2018,paper,An Efficient Signal Processing Technique for Phased Arrays in Satellite Communications,Ehsan Haj Mirza Alian; Mohsen Raeis Zadeh; Hossein Gharaei Garakani; Safieddin Safavi-Naeini,WiP DSD - Work in Progress,,dsdseaawip2018.txt
+5,2018,paper,"Feasable Wearable System for Research, Development and Education on Stress Monitoring",Radovan Stojanovic; Andrej Skraba; Davorin Kofjac,WiP DSD - Work in Progress,,dsdseaawip2018.txt
+5,2018,paper,Features of the Penetrating Radiation Effect on the Electronic Components Characteristics for Aerospace Vehicles Data Processing Systems,A. Belous; M. Kutas; V. Solodukha; I. Lovshenko; V. Stempitsky,WiP DSD - Work in Progress,,dsdseaawip2018.txt
+5,2018,session,Work in Progress (SEAA),Konrad Klöckner,,,dsdseaawip2018.txt
+5,2018,paper,Runtime Mission Reconfiguration via Decentralized and Distributed Architectures,Gabriella Fiore; Davide Di Ruscio; Patrizio Pelliccione,Work in Progress (SEAA),,dsdseaawip2018.txt
+5,2018,paper,Model Transformation of Application Software Component from Classic to Adaptive AUTOSAR: An Approach to Migrate Software Components,Sangita De; Michael Niklas; Juergen Mottok; Premek Brada,Work in Progress (SEAA),,dsdseaawip2018.txt
+5,2018,paper,An In-Vehicle Contact-less Heartbeat Monitoring System Using UWB Sensor,Nao Igawa; Tomoyuki Yokogawa; Yoichiro Sato; Kazutami Arimoto; Isao Kayano,Work in Progress (SEAA),,dsdseaawip2018.txt
+5,2018,paper,Towards Mitigating Security Risks in Cyber Physical System,Maryam Zahid; Irum Inayat; Faiza Allah Bukhsh,Work in Progress (SEAA),,dsdseaawip2018.txt
+5,2018,paper,Towards Advanced Resource Constructs in Business Process Simulation,Sander Peters; Remco Dijkman; Paul Grefen,Work in Progress (SEAA),,dsdseaawip2018.txt
+5,2018,paper,"Microservices, Continuous Architecture, and Technical Debt Interest",Valentina Lenarduzzi; Davide Taibi,Work in Progress (SEAA),,dsdseaawip2018.txt
+6,2020,session,WiP,Karl-Erwin Grosspietsch; Konrad Kloeckner,,,dsdseaawip2020.txt
+6,2020,paper,The Evolution of the DEEP Model to Enable Product Road Mapping in Dynamic Market Environments,Stefan Trieflinger; Jürgen Münch; Dominic Lang,WiP,,dsdseaawip2020.txt
+6,2020,paper,Professional Capacity Building in Intelligent Transportation Systems,Lasanthi Gamage,WiP,,dsdseaawip2020.txt
+6,2020,paper,Practical Use of Windows Data Collector Process and Testing Analysis,Daniel Elambo Atonge; Shokhista Ergasheva; Artem Kruglov; Giancarlo Succi,WiP,,dsdseaawip2020.txt
+6,2020,paper,An Empirical Analysis of Success Factors in the Adoption of the Scaled Agile Framework – First Outcomes from an Empirical Study,Dilshat Salikhov; Giancarlo Succi; Alexander Tormasov,WiP,,dsdseaawip2020.txt
+6,2020,paper,Toward Understanding the Conditions that Promote Higher Attention in Software Developments – A First step on Music and Standups,Rozaliya Amirova; Sergey Masyagin; Anastasia Reprintseva; Giancarlo Succi; Herman Tarasau,WiP,,dsdseaawip2020.txt
+7,2023,session,Work in Progress (WiP),Genci Capi; Zenepe Satka,,,dsdseaawip2023.txt
+7,2023,paper,Development of an Intelligent Compact Crawler Robot for House Foundation Inspection,Keiichiro Masuda; Goragod Pongthanisorn; Genci Capi,Work in Progress (WiP),,dsdseaawip2023.txt
+7,2023,paper,A Simple Embedded System for Solar Tracking,Danko Milić; Radovan Stojanovic,Work in Progress (WiP),,dsdseaawip2023.txt
+7,2023,paper,Recycling of Circuit Boards by Robot Manipulator Using Stereo Vision and Deep Learning,Yuho Takahashi; Goragod Pongthanisorn; Genci Capi,Work in Progress (WiP),,dsdseaawip2023.txt
+7,2023,paper,Towards Modelling 5G Communication in Software Architectures of Vehicular CPS,Zenepe Satka; Saad Mubeen; Mohammad Ashjaei; John Lundbäck,Work in Progress (WiP),,dsdseaawip2023.txt
+7,2023,paper,A Brief of Distributed Data Processing,Clemente Izurieta; Nate Woods; Ann Marie Reinhold,Work in Progress (WiP),,dsdseaawip2023.txt
+7,2023,paper,How Can Simulation-based Safety Testing Help Understand the Real-World Safety of Autonomous Driving Systems?,Fauzia Khan; Laima Dalbina; Hina Anwar; Dietmar Pfahl,Work in Progress (WiP),,dsdseaawip2023.txt
+7,2023,paper,Applying Software Quality in Use Standards to Improve Scientific Software Selection,Yvette D. Hastings; Ann Marie Reinhold,Work in Progress (WiP),,dsdseaawip2023.txt
+7,2023,paper,An Evaluation of Word Embeddings on Vulnerability Prediction with Software Metrics,Sousuke Amasaki; Tomoyuki Yokogawa; Hirohisa Aman,Work in Progress (WiP),,dsdseaawip2023.txt
+7,2023,paper,"An Experimental Platform for Fall Detection Using Beacon, Node MCU and MATLAB",Jovan Djurkovic; Radovan Stojanovic; Betim Cico,Work in Progress (WiP),,dsdseaawip2023.txt
+8,2024,session,Work in Progress (WiP),,,,dsdseaawip2024.txt
+8,2024,paper,On Exploiting PSOP Decomposition for Quantum Synthesis,Anna Bernasconi; Valentina Ciriani; Gianmarco Cuciniello; Asma Taheri Monfared,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,COSOI: True Random Number Generator Based on Coherent Sampling using the FD-SOI technology,Licinius Benea; Florian Pebay-Peyroula; Mikael Carmona; Romain Wacquez,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Towards Sustainable Electronic Design Automation Flow: A Joint Approach Based on Complexity Metrics,Virginie Delalot; Chouki Aktouf; Gilles Fritz; Bastien Gratreaux; Nermine Ali; Lilia Zaourar,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Immersive Environments with Haptic Technology for the Control of an Industrial Robotic Arm,Wilman Paucar; Gustavo Caiza; William Oñate; Morelva Saeteros,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Development of a Firearms and Target Weapons Recognition and Alerting System Applying Artificial Intelligence,Jhonny Jimenez; Jhonatan Toscano; William Oñate; Gustavo Caiza,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Comparing Approaches for Prioritizing and Selecting Scenarios in Simulation-based Safety Testing of Automated Driving Systems,Fauzia Khan; Hina Anwar; Dietmar Pfahl,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Log Frequency Analysis for Anomaly Detection in Cloud Environments at Ericsson,Prathyusha Bendapudi; Vera Simon; Deepika Badampudi,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Towards Real-time Object Detection for Safety Analysis in an ML-Enabled System Simulation,Jubril Gbolahan Adigun; Patrick Aschenbrenner; Michael Felderer,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Tapping in a Remote Vehicle’s onboard LLM to Complement the Ego Vehicle’s Field-of-View,Malsha Ashani Mahawatta Dona; Beatriz Cabrero-Daniel; Yinan Yu; Christian Berger,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,A Systematic Analysis of MLOps Features and Platforms,Leonhard Faubel; Klaus Schmid,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Using GPT-4 for Source Code Documentation,Magdalena Kneidinger; Markus Feneberger; Reinhold Plösch,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Resistance of Radiation Tolerant TMR Shift Registers to Optical Fault Injections,Dmytro Petryk; Peter Langendorfer; Zoya Dyka,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Accelerating Cryptographic Algorithms on RISC-V cores using Carryless Multiplication,Simi Sukumaran; Tripti S Warrier; Babu P S; Neel Gala,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,opoSoM: A Modular Measurement Platform for Dynamic Power Consumption of SoCs,Kristóf Kanics; Meinhard Kissich; Gerhard Wirrer; Tobias Scheipel; Marcel Baunach,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,An Open-source HLS Fully Parameterizable Matrix Multiplication Library for AMD FPGAs,Angelos Athanasiadis; Nikolaos Tampouratzis; Ioannis Papaefstathiou,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Culsans: An Efficient Snoop-based Coherency Unit for the CVA6 Open Source RISC-V application processor,Riccardo Tedeschi; Luca Valente; Gianmarco Ottavi; Enrico Zelioli; Nils Wistoff; Massimiliano Giacometti; Abdul Basit Sajjad; Luca Benini; Davide Rossi,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Many a Little Makes a Mickle: On Micro-Optimisation of Containerised Microservices,Zheng Li,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Optimizing End-to-End test execution: Unleashing the Resource Dispatcher - WiP,Cristian Augusto; Jesús Morán; Claudio de la Riva; Javier Tuya,Work in Progress (WiP),,dsdseaawip2024.txt
+8,2024,paper,Project Security Using Analytical Time Evaluation Techniques,Maksim Goman,Work in Progress (WiP),,dsdseaawip2024.txt
+9,2025,session,Work in Progress (WiP),,,,dsdseaawip2025.txt
+9,2025,paper,Simply-V: A RISC-V Reconfigurable Playground Soft-SoC for Open Hardware Research and Fast Prototyping,Vincenzo Maisto; Stefano Mercogliano; Manuel Maddaluno; Alessandro Cilardo,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,Towards Trustworthy Adaptation of Cyber-Physical Production Systems with Contract-Based Design,Hossein Rahmani; Kristof Meixner; Stefan Biffl,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,Enhancing Public Safety Situational Awareness Using Edge Intelligence,Pedro Lira; Stefano Loss; Karine Costa; Daniel Araújo; Aluizio Rocha Neto; Nelio Cacho; Thais Batista; Everton Cavalcante; Frederico Lopes; Eduardo Nogueira,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,Efficient Neural Network Reduction for AI-on-the-edge Applications through Structural Compression,Adriano Puglisi; Flavia Monti; Christian Napoli; Massimo Mecella,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,Towards Optimized Arithmetic Circuits with MLIR,Louis Ledoux; Pierre Cochard; Florent de Dinechin,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,Towards the evaluation of the Arrowhead SoA in ITS,Luís Ribeiro; Tiago Costa; Ricardo Severino; Luis Lino Ferreira,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,Human Activity Recognition Using SVM-based on micro-Doppler Radar Data Classification,Claire Béranger; Alexandre Bordat; Petr Dobias; Ngoc-Son Vu; Julien Le Kernec; David Guyard; Olivier Romain,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,Queryable Microarchitecture Knowledge Base using Retrieval-Augmented Generation,Vignesh Manjunath; Jesus Pestana; Tobias Scheipel; Marcel Baunach,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,Prompt-to-Metric: LLMs and Graph Algorithms for Platform Ecosystem Health Monitoring,Shady Hegazy; Muhammad Ammar; Christoph Elsner; Jan Bosch; Helena Holmström Olsson,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,CRC: Compressed Reservoir Computing on FPGA via Joint HSIC LASSO-based Pruning and Quantization,Atousa Jafari; Hassan Ghasemzadeh Mohammadi; Marco Platzner,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,Towards a Distributed Quantized Machine Learning Inference Using Commodity SoC-FPGAs Using FINN,Mathieu Hannoun; Stepahne Zuckerman; Olivier Romain,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,Optimal Graph Model Schema Injection for Large Language Model-Generated Cypher Queries,Shady Hegazy; Nouman Nusrallah; Christoph Elsner; Jan Bosch; Helena Holmström Olsson,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,Reliability-Aware Hyperparameter Optimization for ANN-to-SNN Conversion,Saeed Sharifian; Mahdi Taheri; Vahid Rashtchi; Ali Azarpeyvand; Christian Herglotz; Maksim Jenihhin,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,Multi Hardware-Attack Dataset and ML-based Detection Using Processor Stress Patterns on x86,David Andreu; Beatriz Otero; Ramon Canal,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,An Approach for Automotive ECU Diagnosis via Ethernet Snooping & Microcontroller Tracing,Zafer Attal; Matthias Ernst; Gasper Skvarc Bozic; Ibai Irigoyen Ceberio; Albrecht Mayer; Thomas Wild; Andreas Herkersdorf,Work in Progress (WiP),,dsdseaawip2025.txt
+9,2025,paper,Patterns in Design of Microservices Architecture: IT Practitioners' Perspective,Vadim Peczyński; Joanna Szłapczyńska; Anna Szopińska,Work in Progress (WiP),,dsdseaawip2025.txt
+10,2026,session,Work in Progress (WiP),,,,dsdseaawip2026.txt
+10,2026,paper,Autotuned Distribution of Multi-DNN Workloads on Multi-Accelerator SoCs,Federico Nicolás Peccia; Avik Bhatnagar; Oliver Bringmann,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,Clock-glitch Fault Characterization by Timing Comparison with Laser Fault Injection,Ludovic Claudepierre; Edna Rocio Ferrucho-Alvarez; Laurent Le Brizoual; Laurent Pichon,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,Dolunay: Architectural Support for Independent Thread Scheduling in a RISC-V SIMT Accelerator,Ahmet Zahit Can; Erkan Uslu,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,Operation Count as a Performance Predictor: An Empirical Study of Lightweight AEAD Schemes,Raphaël Wintersdorff; Renaud Pacalet; Laurent Sauvage,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,Instruction Flow Amplifier: A Novel Architecture for In-Order Processor Front-End Optimization,João Antônio Temochko Andre; Alexandre Beletti Ferreira,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,A Dual-Head Model for Host based Intrusion Detection on System-Call traces,Matthias Dippold; Sofia Maragkou; Matthias Wess; Thilo Sauter; Grigorios Chrysos; Sotiris Ioannidis,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,A Compiler-Aware Framework for Partitioned Neural Network Inference on FPGA DPUs,Federico Buccellato; Luca Mannini; Corrado De Sio,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,An Exploratory Study on Code Smells Detection and Refactoring using LLMs,Giorgia Paisi; Francesca Arcelli Fontana; Bartosz Walter,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,Microservice Decomposition using Many-Objective Optimization,Vadim Peczyński; Joanna Szłapczyńska,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,Knowledge Retrieval Architectures for AI-Assisted Software Development: From Static Context to Autonomous Development Agents,Norbert Fijałek; Ilona Bluemke; Piotr Gawrysiak,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,SIAM DSL: Accessible Structured Text for Bridging the Architecture-Impact Gap in Cyber-Physical Production Systems,Stefan Biffl; Tobias Bein; Sebastian Kropatschek; Kristof Meixner; Arndt Lüder,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,Large Language Models for Software Architecture Design Support in Self-Adaptive Systems: Early Insights from an Exploratory Systematic Review,Nadeem Abbas; Nazia Shahzadi,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,Study of PicoTDC Performance for FIT Detector Upgrade in ALICE Experiment at CERN,Łukasz Drzensla; Sebastian Koryciak; Olksandr Savchenko; Paweł Russek,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,Design and Implementation of Three-stage RISC-V Microprocessor for Education,Jan Ber,Work in Progress (WiP),,dsdseaawip2026.txt
+10,2026,paper,A Low-Power ADC-Free Resistive Sensor Readout Circuit for μC-Based Microsystems,João Maia Aguiar; José Machado da Silva,Work in Progress (WiP),,dsdseaawip2026.txt
